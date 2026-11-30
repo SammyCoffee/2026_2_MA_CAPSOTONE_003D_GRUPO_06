@@ -6,9 +6,9 @@
 
 | Archivo | Resultado documentado | Límite |
 |---|---|---|
-| [Comunicación ESP32–API](API_01_ESP32_Envio_Lectura_HTTP200.png) | Lectura de UID, evento_id, envío JSON, HTTP 200 y respuesta de la API | La respuesta comienza «El alumno ya…». No demuestra inserción de una asistencia nueva. |
-| [Prevención de evento repetido](API_02_Evento_Repetido_Sin_Duplicados.png) | Resultado evento_repetido, 7 registros antes y 7 después | Prueba aislada en COPIA DE PRUEBAS; no certifica todos los casos de asistencia duplicada diaria. |
-| [Montaje ESP32 y PN532](HARDWARE_01_ESP32_PN532_Montaje.jpeg) | Hardware y conexiones | La fotografía no demuestra transmisión ni inserción. |
+| [Comunicación ESP32–API](API_01_ESP32_Envio_Lectura_HTTP200_SANITIZADA.png) | Lectura, envío y HTTP 200. UID y datos de solicitud/respuesta ocultos | El HTTP 200 acredita respuesta, con inserción sin verificar nueva. |
+| [Prevención de evento repetido](API_02_Evento_Repetido_Sin_Duplicados_SANITIZADA.png) | Resultado evento_repetido, 7 registros antes y 7 después | Prueba aislada en COPIA DE PRUEBAS; no certifica todos los casos de asistencia duplicada diaria. |
+| [Montaje ESP32 y PN532](HARDWARE_01_ESP32_PN532_Montaje_SANITIZADA.png) | Hardware y conexiones | La fotografía no demuestra transmisión ni inserción. |
 | [Tarjeta de prueba y lector](HARDWARE_02_Tarjeta_Prueba_PN532.jpeg) | Vista del ESP32 y PN532 conectados; la tarjeta se ve en la fotografía 1 | La respuesta de lectura se respalda por separado en el monitor serie. |
 
 Estas capturas están documentadas y **pendientes de revisión docente**. Adicionalmente, el equipo informó el 25-10-2026 una prueba en terminal de Flask y SQLite temporal que se registra a continuación; no la confundimos con ejecución en la escuela.
@@ -57,3 +57,5 @@ El TXT original de terminal y su informe técnico se conservan en sus rutas exis
 - [Registro DOC-01](DOC01_Reapertura_dd7f7cc.json) y [captura](DOC01_Reapertura_Chromium_dd7f7cc.png) · reapertura de la sesión ficticia 1 después de recargar, 30-11-2026. La prueba se ejecutó en Chromium, Flask local y SQLite temporal.
 
 La cadena física RFID, el firmware offline y el piloto institucional siguen pendientes.
+
+[Control de privacidad de originales y copias](../../../RECOMENDACION_HISTORICOS_PRIVACIDAD_2026-11-17.md).

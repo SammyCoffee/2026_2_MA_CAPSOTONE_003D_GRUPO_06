@@ -62,7 +62,7 @@ Se documentan tablas y consulta SQLite, comunicación ESP32–API y rechazo de e
 | Informe Final Capstone | [Versiones anteriores](Historial_Borradores/README.md) | [Informe Final Capstone — redacción aprobada por el equipo](MPAZ_RFID_Informe_Final_Capstone_003D.docx) | Vigente |
 | Presentación Fase 2 | [Abrir archivo](../Evidencias_Proyecto/Presentacion_Proyecto/MPAZ_Fase2_Presentacion.pptx) | Original sin cambios | Para revisión académica |
 | Diario 3.1 de Samantha | [Abrir archivo](../../Fase_3/Evidencias_Individuales/MPAZ_RFID_Diario_Reflexion_3_1_Samantha_Tapia_PARA_REVISION.docx) | Original sin cambios | Para revisión académica |
-| Presentación Final Capstone | [Versiones anteriores](../../Fase_3/Evidencias_Grupales/Historial_Borradores) | [Presentación Final — enfoque docente para la defensa del 25 de noviembre de 2026](../../Fase_3/Evidencias_Grupales/MPAZ_RFID_Grupo6_Presentacion_FINAL_ENFOQUE_DOCENTE_2026-11-25.pptx) | Vigente |
+| Presentación Final Capstone | [Versiones anteriores](../../Fase_3/Evidencias_Grupales/Historial_Borradores) | [Presentación oficial de defensa — cuatro diapositivas, dos minutos](../../Fase_3/Evidencias_Grupales/MPAZ_RFID_Capstone_4_Diapositivas_2_Minutos.pptx) | Vigente |
 
 [Revisión completa y pendientes vigentes](../../REVISION_ACADEMICA_2026-11-09.md). El formulario 2.6 y las versiones previas se conservan como antecedentes. La entrega vigente se identifica al inicio.
 

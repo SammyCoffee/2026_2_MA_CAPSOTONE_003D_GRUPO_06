@@ -28,3 +28,21 @@ Se creó y verificó una copia sanitizada F02 en la revisión privada: oculta an
 ## Conclusión operativa
 
 No se confirmó exposición de una clave API ni uso actual de las tarjetas; tampoco se puede certificar riesgo nulo. La nueva preparación evita añadir los identificadores, pero no elimina la exposición histórica. Se puede revisar y autorizar el siguiente commit estrictamente documental con copias sanitizadas; mantener abierta la comprobación privada de vigencia, prioritariamente antes de uso escolar de esas tarjetas. No se realizaron commit, push ni operaciones sobre tarjetas o bases.
+
+## Cierre de defensa · originales públicos y copias de consulta
+
+La rama pública conserva los archivos fuente de la tabla. Las copias se guardan como PNG plano, con máscaras opacas y sin metadatos, verificadas píxel a píxel fuera de las máscaras. Las rutas de los originales se indican para trazabilidad. Usar las copias protegidas al presentar o compartir evidencias.
+
+| Original que continúa público, relativo a documentacion/capstone | Zona expuesta | Copia de consulta | SHA-256 de la copia |
+|---|---|---|---|
+| `Fase_2/Evidencias_Proyecto/Evidencias_Sistema_Aplicacion/API_01_ESP32_Envio_Lectura_HTTP200.png` | UID, identificadores y datos de solicitud/respuesta | [API_01_ESP32_Envio_Lectura_HTTP200_SANITIZADA.png](Fase_2/Evidencias_Proyecto/Evidencias_Sistema_Aplicacion/API_01_ESP32_Envio_Lectura_HTTP200_SANITIZADA.png) | `6d677aac41792b553d11f723dda798bade185b5d3ea7cc31c4e3d3b008affa08` |
+| `Fase_2/Evidencias_Proyecto/Evidencias_Sistema_Aplicacion/HARDWARE_01_ESP32_PN532_Montaje.jpeg` | anotaciones de tarjeta y etiqueta de componente | [HARDWARE_01_ESP32_PN532_Montaje_SANITIZADA.png](Fase_2/Evidencias_Proyecto/Evidencias_Sistema_Aplicacion/HARDWARE_01_ESP32_PN532_Montaje_SANITIZADA.png) | `4e321dba841bf55510f980e4603098db71c3f4529a56511d05d6675dd200eebe` |
+| `Fase_2/Evidencias_Proyecto/Base_de_Datos/BD_01_Estructura_Tablas_SQLite.png` | prompt y datos del entorno de terminal | [BD_01_Estructura_Tablas_SQLite_SANITIZADA.png](Fase_2/Evidencias_Proyecto/Base_de_Datos/BD_01_Estructura_Tablas_SQLite_SANITIZADA.png) | `ee8af40c75eee64baed222616b8771e5c2cb2c575f5e2553122ef955ce3b8561` |
+| `Fase_2/Evidencias_Proyecto/Base_de_Datos/BD_02_Consulta_Asistencia_Demo_2026-10-13.png` | prompt y datos del entorno de terminal | [BD_02_Consulta_Asistencia_Demo_2026-10-13_SANITIZADA.png](Fase_2/Evidencias_Proyecto/Base_de_Datos/BD_02_Consulta_Asistencia_Demo_2026-10-13_SANITIZADA.png) | `e0e2b8b48299a61e7c2b988a65f33900c826ce061c8a0bb30200f690d8eb9d06` |
+| `Fase_2/Evidencias_Proyecto/Evidencias_Sistema_Aplicacion/API_02_Evento_Repetido_Sin_Duplicados.png` | prompt y datos del entorno de terminal | [API_02_Evento_Repetido_Sin_Duplicados_SANITIZADA.png](Fase_2/Evidencias_Proyecto/Evidencias_Sistema_Aplicacion/API_02_Evento_Repetido_Sin_Duplicados_SANITIZADA.png) | `d93f63eb8a2b57e0534f847c14ddaecadffd8efa760bf26fecbecc5a9b9c7744` |
+
+**Originales embebidos.** La guía histórica `Fase_2/Evidencias_Grupales/2.4_GuiaEstudiante_Fase_2_DesarrolloProyecto_APT_MPAZ_RFID_ANEXOS_VERIFICABLES_REVISION.docx` conserva esos cinco originales, confirmados por coincidencia SHA-256. Dentro del paquete Word corresponden a `word/media/image5.png` (BD_01), `image6.png` (BD_02), `image7.png` (API_01), `image8.png` (API_02) e `image9.jpeg` (HARDWARE_01). También se conservan los blobs en commits previos. Esta identificación cubre los originales verificados y las coincidencias binarias de la rama; otras reproducciones transformadas o distribuidas fuera de ella requieren revisión propia.
+
+**Presentación de defensa.** Se cubrieron trazos tenues en la tarjeta de la fotografía de montaje embebida en la segunda diapositiva. Fuera de esa zona se preservaron los píxeles, y se mantuvieron intactos el texto, las notas, el diseño y los demás componentes del PPTX. Las dos capturas docentes muestran datos ficticios.
+
+Siguen pendientes la comprobación privada de vigencia del UID y la decisión institucional sobre visibilidad, tratamiento del histórico y medidas sobre la tarjeta o credenciales si corresponde. No se confirmó exposición de credenciales activas en estos elementos. Cualquier cambio de visibilidad, rotación o tratamiento del historial requiere autorización separada.
