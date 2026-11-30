@@ -1,5 +1,7 @@
 # Fase 3 — documentación para revisión
 
+[Índice maestro de evidencias](../INDICE_MAESTRO_EVIDENCIAS_CAPSTONE.md)
+
 - [Individuales](Evidencias_Individuales/): diario 3.1 de Samantha disponible; Lucas pendiente.
 - [Grupales](Evidencias_Grupales/). [Presentación Final — enfoque docente para la defensa del 25 de noviembre de 2026](Evidencias_Grupales/MPAZ_RFID_Grupo6_Presentacion_FINAL_ENFOQUE_DOCENTE_2026-11-25.pptx) · [Versiones anteriores](Evidencias_Grupales/Historial_Borradores).
 
@@ -7,7 +9,7 @@
 |---|---|---|---|
 | Vista Lógica | [Abrir archivo](../Fase_2/Evidencias_Proyecto/Evidencias_Documentacion/Vistas_4mas1/MPAZ_RFID_Formulario_Vista_Logica_003D_PARA_REVISION.docx) | [Revisión 09-11-2026](../Fase_2/Evidencias_Proyecto/Evidencias_Documentacion/Vistas_4mas1/MPAZ_RFID_Formulario_Vista_Logica_003D_REVISION_2026-11-09.docx) | Para revisión académica |
 | Vista de Desarrollo | [Abrir archivo](../Fase_2/Evidencias_Proyecto/Evidencias_Documentacion/Vistas_4mas1/MPAZ_RFID_Formulario_Vista_Desarrollo_003D_PARA_REVISION.docx) | [Revisión 09-11-2026](../Fase_2/Evidencias_Proyecto/Evidencias_Documentacion/Vistas_4mas1/MPAZ_RFID_Formulario_Vista_Desarrollo_003D_REVISION_2026-11-09.docx) | Para revisión académica |
-| Informe Final Capstone | [Versiones anteriores](../Fase_2/Evidencias_Grupales/Historial_Borradores/README.md) | [Informe Final Capstone — versión extensa de 20 apartados](../Fase_2/Evidencias_Grupales/MPAZ_RFID_Informe_Final_Capstone_003D.docx) | Vigente |
+| Informe Final Capstone | [Versiones anteriores](../Fase_2/Evidencias_Grupales/Historial_Borradores/README.md) | [Informe Final Capstone — redacción aprobada por el equipo](../Fase_2/Evidencias_Grupales/MPAZ_RFID_Informe_Final_Capstone_003D.docx) | Vigente |
 | Presentación Fase 2 | [Abrir archivo](../Fase_2/Evidencias_Proyecto/Presentacion_Proyecto/MPAZ_Fase2_Presentacion.pptx) | Original sin cambios | Para revisión académica |
 | Diario 3.1 de Samantha | [Abrir archivo](Evidencias_Individuales/MPAZ_RFID_Diario_Reflexion_3_1_Samantha_Tapia_PARA_REVISION.docx) | Original sin cambios | Para revisión académica |
 | Presentación Final Capstone | [Versiones anteriores](Evidencias_Grupales/Historial_Borradores) | [Presentación Final — enfoque docente para la defensa del 25 de noviembre de 2026](Evidencias_Grupales/MPAZ_RFID_Grupo6_Presentacion_FINAL_ENFOQUE_DOCENTE_2026-11-25.pptx) | Vigente |

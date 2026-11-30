@@ -1,15 +1,17 @@
 # Evidencias del proyecto — Fase 2
 
+[Índice maestro de evidencias](../../INDICE_MAESTRO_EVIDENCIAS_CAPSTONE.md)
+
 | Categoría de la pauta | Estado |
 |---|---|
 | [Presentación del proyecto](Presentacion_Proyecto/) | Pendiente |
 | [Evidencias de documentación](Evidencias_Documentacion/) | **Tres fichas de avance, dos PDF y siete PNG de apoyo visual disponibles**; pendientes de revisión ([diagramas](Evidencias_Documentacion/README_DIAGRAMAS.md)) |
-| [Evidencias del sistema/aplicación](Evidencias_Sistema_Aplicacion/) | Comunicación ESP32–API, evento repetido y montaje documentados; validación integral pendiente |
-| [Base de datos](Base_de_Datos/) | Tablas y consulta demo disponibles; esquema completo e integridad pendientes |
+| [Evidencias del sistema/aplicación](Evidencias_Sistema_Aplicacion/) | Montaje histórico, simulaciones, pruebas locales con `dd7f7cc` y reapertura DOC-01. Validación física integral pendiente. |
+| [Base de datos](Base_de_Datos/) | Tablas y consulta demo. Integridad de SQLite temporal registrada en [Semana 16](Evidencias_Semana16/README.md). Base institucional sin verificar en estos ensayos. |
 
 [Control académico de entregas](../CONTROL_ENTREGAS_FASE_2.md)
 
-[Checklist de diez grupos de capturas por realizar](PLAN_EVIDENCIAS_PENDIENTES.md). Hay respaldo parcial de SQLite, comunicación, evento repetido y hardware; el control distingue las pruebas aún pendientes.
+[Control histórico de Ficha 05](PLAN_EVIDENCIAS_PENDIENTES.md). Para las verificaciones posteriores y las limitaciones vigentes, consultar el índice maestro.
 
 Los archivos de código siguen en la raíz del repositorio. Para evidencias técnicas se utilizarán únicamente datos ficticios o anonimizados, sin claves ni datos personales.
 
@@ -41,7 +43,7 @@ El TXT original de terminal y su informe técnico se conservan en sus rutas exis
 |---|---|---|---|
 | Vista Lógica | [Abrir archivo](Evidencias_Documentacion/Vistas_4mas1/MPAZ_RFID_Formulario_Vista_Logica_003D_PARA_REVISION.docx) | [Revisión 09-11-2026](Evidencias_Documentacion/Vistas_4mas1/MPAZ_RFID_Formulario_Vista_Logica_003D_REVISION_2026-11-09.docx) | Para revisión académica |
 | Vista de Desarrollo | [Abrir archivo](Evidencias_Documentacion/Vistas_4mas1/MPAZ_RFID_Formulario_Vista_Desarrollo_003D_PARA_REVISION.docx) | [Revisión 09-11-2026](Evidencias_Documentacion/Vistas_4mas1/MPAZ_RFID_Formulario_Vista_Desarrollo_003D_REVISION_2026-11-09.docx) | Para revisión académica |
-| Informe Final Capstone | [Versiones anteriores](../Evidencias_Grupales/Historial_Borradores/README.md) | [Informe Final Capstone — versión extensa de 20 apartados](../Evidencias_Grupales/MPAZ_RFID_Informe_Final_Capstone_003D.docx) | Vigente |
+| Informe Final Capstone | [Versiones anteriores](../Evidencias_Grupales/Historial_Borradores/README.md) | [Informe Final Capstone — redacción aprobada por el equipo](../Evidencias_Grupales/MPAZ_RFID_Informe_Final_Capstone_003D.docx) | Vigente |
 | Presentación Fase 2 | [Abrir archivo](Presentacion_Proyecto/MPAZ_Fase2_Presentacion.pptx) | Original sin cambios | Para revisión académica |
 | Diario 3.1 de Samantha | [Abrir archivo](../../Fase_3/Evidencias_Individuales/MPAZ_RFID_Diario_Reflexion_3_1_Samantha_Tapia_PARA_REVISION.docx) | Original sin cambios | Para revisión académica |
 | Presentación Final Capstone | [Versiones anteriores](../../Fase_3/Evidencias_Grupales/Historial_Borradores) | [Presentación Final — enfoque docente para la defensa del 25 de noviembre de 2026](../../Fase_3/Evidencias_Grupales/MPAZ_RFID_Grupo6_Presentacion_FINAL_ENFOQUE_DOCENTE_2026-11-25.pptx) | Vigente |

@@ -13,7 +13,7 @@ Los seis adjuntos se incorporan con los nombres solicitados, retirando únicamen
 | Informe Final 2.6 | [Abrir archivo](Fase_2/Evidencias_Grupales/Historial_Borradores/2.6_Informe_Final_Fase2_MPAZ_RFID_003D_BORRADOR_PARA_REVISION.docx) | [Revisión 09-11-2026](Fase_2/Evidencias_Grupales/Historial_Borradores/2.6_Informe_Final_Fase2_MPAZ_RFID_003D_BORRADOR_REVISION_2026-11-09.docx) | Para revisión académica |
 | Presentación Fase 2 | [Abrir archivo](Fase_2/Evidencias_Proyecto/Presentacion_Proyecto/MPAZ_Fase2_Presentacion.pptx) | Original sin cambios | Para revisión académica |
 | Diario 3.1 de Samantha | [Abrir archivo](Fase_3/Evidencias_Individuales/MPAZ_RFID_Diario_Reflexion_3_1_Samantha_Tapia_PARA_REVISION.docx) | Original sin cambios | Para revisión académica |
-| Presentación Final Capstone | [Abrir archivo](Fase_3/Evidencias_Grupales/MPAZ_RFID_Presentacion_Final_Capstone_003D_PARA_REVISION.pptx) | Original sin cambios | Para revisión académica |
+| Presentación Final Capstone | [Abrir archivo](Fase_3/Evidencias_Grupales/Historial_Borradores/MPAZ_RFID_Presentacion_Final_Capstone_003D_PARA_REVISION.pptx) | Original sin cambios | Para revisión académica |
 
 ## Fuentes y método
 

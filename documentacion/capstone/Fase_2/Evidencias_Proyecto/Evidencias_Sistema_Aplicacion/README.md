@@ -1,5 +1,7 @@
 # Evidencias del sistema y la aplicación — Fase 2
 
+[Índice maestro de evidencias](../../../INDICE_MAESTRO_EVIDENCIAS_CAPSTONE.md)
+
 ## Evidencias disponibles para revisión
 
 | Archivo | Resultado documentado | Límite |
@@ -48,3 +50,10 @@ El TXT original de terminal y su informe técnico se conservan en sus rutas exis
 ## Bitácora Semana 15 recibida 17-11-2026
 
 [Bitácora para revisión](Bitacora_Semana_15_MPAZ_RFID_003D_2026-11-17.docx). Registra pruebas aisladas y mantiene pendientes grupo, cadena física PN532/ESP32/API/SQLite y QA en navegador. La escritura de calendario en las pruebas se habilitó explícitamente; no se presupone habilitada en producción.
+
+## Ensayos posteriores con el candidato local dd7f7cc
+
+- [Resultados de 68BE](Resultados_automatizados_68BE.txt) · 92 casos Python, tres pruebas JavaScript y tres recorridos Chromium, con datos ficticios.
+- [Registro DOC-01](DOC01_Reapertura_dd7f7cc.json) y [captura](DOC01_Reapertura_Chromium_dd7f7cc.png) · reapertura de la sesión ficticia 1 después de recargar, 30-11-2026. La prueba se ejecutó en Chromium, Flask local y SQLite temporal.
+
+La cadena física RFID, el firmware offline y el piloto institucional siguen pendientes.

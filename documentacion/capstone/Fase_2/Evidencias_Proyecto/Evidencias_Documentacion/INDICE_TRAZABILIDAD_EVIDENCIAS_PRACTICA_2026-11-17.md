@@ -89,7 +89,7 @@ Las nueve versiones publicadas de referencia se conservan sin modificar. Se prop
 | [MPAZ_RFID_Vista_Logica_003D_ACTUALIZADA_2026-11-17.docx](Vistas_4mas1/MPAZ_RFID_Vista_Logica_003D_ACTUALIZADA_2026-11-17.docx) | [MPAZ_RFID_Vista_Logica_003D_ACTUALIZADA_PRACTICA_REVISION_2026-11-17.docx](Vistas_4mas1/MPAZ_RFID_Vista_Logica_003D_ACTUALIZADA_PRACTICA_REVISION_2026-11-17.docx) |
 | [MPAZ_RFID_Vista_Procesos_003D_2026-11-17.docx](Vistas_4mas1/MPAZ_RFID_Vista_Procesos_003D_2026-11-17.docx) | [MPAZ_RFID_Vista_Procesos_003D_PRACTICA_REVISION_2026-11-17.docx](Vistas_4mas1/MPAZ_RFID_Vista_Procesos_003D_PRACTICA_REVISION_2026-11-17.docx) |
 | [Bitacora_Semana_15_MPAZ_RFID_003D_2026-11-17.docx](../Evidencias_Sistema_Aplicacion/Bitacora_Semana_15_MPAZ_RFID_003D_2026-11-17.docx) | [Bitacora_Semana_15_MPAZ_RFID_003D_PRACTICA_REVISION_2026-11-17.docx](../Evidencias_Sistema_Aplicacion/Bitacora_Semana_15_MPAZ_RFID_003D_PRACTICA_REVISION_2026-11-17.docx) |
-| [MPAZ_RFID_Presentacion_Final_Capstone_003D_2026-11-17.pptx](../../../Fase_3/Evidencias_Grupales/MPAZ_RFID_Presentacion_Final_Capstone_003D_2026-11-17.pptx) | [MPAZ_RFID_Presentacion_Final_Capstone_003D_PRACTICA_REVISION_2026-11-17.pptx](../../../Fase_3/Evidencias_Grupales/MPAZ_RFID_Presentacion_Final_Capstone_003D_PRACTICA_REVISION_2026-11-17.pptx) |
+| [MPAZ_RFID_Presentacion_Final_Capstone_003D_2026-11-17.pptx](../../../Fase_3/Evidencias_Grupales/Historial_Borradores/MPAZ_RFID_Presentacion_Final_Capstone_003D_2026-11-17.pptx) | [MPAZ_RFID_Presentacion_Final_Capstone_003D_PRACTICA_REVISION_2026-11-17.pptx](../../../Fase_3/Evidencias_Grupales/Historial_Borradores/MPAZ_RFID_Presentacion_Final_Capstone_003D_PRACTICA_REVISION_2026-11-17.pptx) |
 
 ## Privacidad y pendientes
 

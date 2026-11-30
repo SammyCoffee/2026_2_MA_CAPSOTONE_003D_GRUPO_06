@@ -22,7 +22,7 @@
 | `2.4_GuiaEstudiante_Fase_2_DesarrolloProyectoAPT.docx` (Español) | **Nueva versión con anexos verificables disponible; pendiente de revisión docente. Borrador anterior conservado** | Contiene resumen, monitoreo, evidencias y ajustes |
 | Versión 2.4 en inglés | **Optativa — no incorporada** | Solo si el equipo decide realizarla |
 | `PLANILLA DE EVALUACIÓN AVANCE FASE 2.xlsx` | **Pendiente** | No inventar valoraciones ni aprobación docente |
-| Informe Final Capstone (Español) | **Vigente para entrega académica** | [Word, 20 apartados](Evidencias_Grupales/MPAZ_RFID_Informe_Final_Capstone_003D.docx) · [Formulario 2.6 histórico](Evidencias_Grupales/Historial_Borradores/MPAZ_RFID_Informe_2_6_CORREGIDO_FINAL_2026-11-24.docx) |
+| Informe Final Capstone (Español) | **Vigente · redacción aprobada por el equipo** | [Word, 20 apartados](Evidencias_Grupales/MPAZ_RFID_Informe_Final_Capstone_003D.docx) · [Formulario 2.6 histórico](Evidencias_Grupales/Historial_Borradores/MPAZ_RFID_Informe_2_6_CORREGIDO_FINAL_2026-11-24.docx) |
 | Versión 2.6 en inglés | **Optativa — no incorporada** | Solo si el equipo decide realizarla |
 | `PLANILLA DE EVALUACIÓN FINAL FASE 2.xlsx` | **Pendiente** | No alterar puntuaciones oficiales |
 
@@ -136,6 +136,6 @@ Este inventario actualiza las cantidades históricas anteriores: [Fichas de Iter
 | Informe Final 2.6 | [Abrir archivo](Evidencias_Grupales/Historial_Borradores/2.6_Informe_Final_Fase2_MPAZ_RFID_003D_BORRADOR_PARA_REVISION.docx) | [Revisión 09-11-2026](Evidencias_Grupales/Historial_Borradores/2.6_Informe_Final_Fase2_MPAZ_RFID_003D_BORRADOR_REVISION_2026-11-09.docx) | Para revisión académica |
 | Presentación Fase 2 | [Abrir archivo](Evidencias_Proyecto/Presentacion_Proyecto/MPAZ_Fase2_Presentacion.pptx) | Original sin cambios | Para revisión académica |
 | Diario 3.1 de Samantha | [Abrir archivo](../Fase_3/Evidencias_Individuales/MPAZ_RFID_Diario_Reflexion_3_1_Samantha_Tapia_PARA_REVISION.docx) | Original sin cambios | Para revisión académica |
-| Presentación Final Capstone | [Abrir archivo](../Fase_3/Evidencias_Grupales/MPAZ_RFID_Presentacion_Final_Capstone_003D_PARA_REVISION.pptx) | Original sin cambios | Para revisión académica |
+| Presentación Final Capstone | [Abrir archivo](../Fase_3/Evidencias_Grupales/Historial_Borradores/MPAZ_RFID_Presentacion_Final_Capstone_003D_PARA_REVISION.pptx) | Original sin cambios | Para revisión académica |
 
 [Revisión completa y pendientes vigentes](../REVISION_ACADEMICA_2026-11-09.md). Los apartados anteriores registran antecedentes; 2.6 y presentaciones ya están disponibles como borradores. No se consideran aprobados.

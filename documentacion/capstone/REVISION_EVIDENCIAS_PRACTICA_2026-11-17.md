@@ -38,7 +38,7 @@ Los ocho Word incluyen una nota común que distingue todos estos niveles. La pre
 | [MPAZ_RFID_Vista_Logica_003D_ACTUALIZADA_PRACTICA_REVISION_2026-11-17.docx](Fase_2/Evidencias_Proyecto/Evidencias_Documentacion/Vistas_4mas1/MPAZ_RFID_Vista_Logica_003D_ACTUALIZADA_PRACTICA_REVISION_2026-11-17.docx) | 4 |
 | [MPAZ_RFID_Vista_Procesos_003D_PRACTICA_REVISION_2026-11-17.docx](Fase_2/Evidencias_Proyecto/Evidencias_Documentacion/Vistas_4mas1/MPAZ_RFID_Vista_Procesos_003D_PRACTICA_REVISION_2026-11-17.docx) | 4 |
 | [Bitacora_Semana_15_MPAZ_RFID_003D_PRACTICA_REVISION_2026-11-17.docx](Fase_2/Evidencias_Proyecto/Evidencias_Sistema_Aplicacion/Bitacora_Semana_15_MPAZ_RFID_003D_PRACTICA_REVISION_2026-11-17.docx) | 4 |
-| [MPAZ_RFID_Presentacion_Final_Capstone_003D_PRACTICA_REVISION_2026-11-17.pptx](Fase_3/Evidencias_Grupales/MPAZ_RFID_Presentacion_Final_Capstone_003D_PRACTICA_REVISION_2026-11-17.pptx) | 14 |
+| [MPAZ_RFID_Presentacion_Final_Capstone_003D_PRACTICA_REVISION_2026-11-17.pptx](Fase_3/Evidencias_Grupales/Historial_Borradores/MPAZ_RFID_Presentacion_Final_Capstone_003D_PRACTICA_REVISION_2026-11-17.pptx) | 14 |
 
 El Informe 2.6 y el extenso APT incorporan F03/F11 protegidas. Física incorpora F03; Lógica incorpora el par F20/F21; Procesos, Escenarios, Desarrollo y Bitácora actualizan sus referencias y límites. La presentación sustituye las imágenes centrales de la demostración por F03/F11 sanitizadas. Los diagramas 4+1 se conservan con sus bytes, dimensiones y páginas dedicadas; las capturas ilustran la evidencia sin redefinir la arquitectura.
 

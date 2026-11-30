@@ -6,6 +6,8 @@ Versiones anteriores de las guías 2.4 y 2.6, conservadas íntegramente.
 
 ## Documentos
 
+- [Informe final anterior con evidencias visuales](MPAZ_RFID_Informe_Final_Capstone_003D_Evidencias_Visuales_ef99f86.docx) · estado del commit `ef99f86`, conservado íntegro al publicar la redacción aprobada.
+
 - [Formulario 2.6 completado del 24 de noviembre de 2026](MPAZ_RFID_Informe_2_6_CORREGIDO_FINAL_2026-11-24.docx) — antecedente inmediato del [Informe Final Capstone vigente](../MPAZ_RFID_Informe_Final_Capstone_003D.docx).
 
 - [2.4_GuiaEstudiante_Fase_2_DesarrolloProyecto_APT_MPAZ_RFID_BORRADOR.docx](2.4_GuiaEstudiante_Fase_2_DesarrolloProyecto_APT_MPAZ_RFID_BORRADOR.docx)

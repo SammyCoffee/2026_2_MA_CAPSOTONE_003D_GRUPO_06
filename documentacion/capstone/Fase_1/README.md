@@ -1,5 +1,7 @@
 # Fase 1 — Definición del proyecto APT
 
+[Índice maestro de evidencias](../INDICE_MAESTRO_EVIDENCIAS_CAPSTONE.md)
+
 Conforme a la pauta de la Fase 1, se separan las evidencias individuales de las grupales. No se han creado documentos ficticios.
 
 ## Evidencias individuales

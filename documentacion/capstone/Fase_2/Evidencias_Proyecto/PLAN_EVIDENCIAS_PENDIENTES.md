@@ -2,6 +2,8 @@
 
 **Proyecto:** Sistema MPAZ RFID · Capstone APT122
 
+Registro histórico de Ficha 05. Para evidencia posterior de permisos, reportes y reapertura tras recargar, consultar el [índice maestro](../../INDICE_MAESTRO_EVIDENCIAS_CAPSTONE.md).
+
 Se recibieron seis imágenes técnicas y una nueva guía 2.4 con anexos. Además, el equipo compartió el resultado de una **prueba simulada el 25-10-2026** con Flask.test_client y SQLite temporal. «Documentado» significa respaldo disponible; **no significa aprobación docente ni validación del hardware físico**. La ejecución simulada fue informada por el equipo, no realizada de forma independiente aquí.
 
 | N.º | Estado | Respaldo y alcance | Pendiente |

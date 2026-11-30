@@ -1,5 +1,7 @@
 # Evidencias de Semana 16 del Informe Final 2.6
 
+[Índice maestro de evidencias](../../../INDICE_MAESTRO_EVIDENCIAS_CAPSTONE.md)
+
 MPAZ RFID, Duoc UC, sección 003D. Verificaciones del 17 de noviembre de 2026 en una demostración local con datos ficticios. Los nombres, identificadores de eventos, usuarios y UID de prueba pertenecen al conjunto sintético. Las capturas se prepararon sin metadatos anexos y conservan los mismos píxeles.
 
 | Código | Evidencia | Resultado observado | Tipo | Respaldo | Estado | Limitaciones |
@@ -25,3 +27,7 @@ El [INTEGRIDAD_SQLITE_FINAL.json](Controles_de_Trazabilidad/INTEGRIDAD_SQLITE_FI
 VIS-01 a VIS-04 siguen pendientes como recorridos completos. El alta y cambios de estado de tarjetas en navegador y el mantenimiento visual de cursos, asignaturas y asignaciones quedan pendientes. Las verificaciones de esta carpeta corresponden al alcance de la demo local.
 
 [Manifiesto SHA-256](SHA256SUMS.txt)
+
+## Evidencia posterior
+
+La reapertura de la misma sesión tras recargar se verificó el 30-11-2026 en Chromium local con el candidato `dd7f7cc`. [Registro DOC-01](../Evidencias_Sistema_Aplicacion/DOC01_Reapertura_dd7f7cc.json) · [Captura](../Evidencias_Sistema_Aplicacion/DOC01_Reapertura_Chromium_dd7f7cc.png). Esta ejecución es independiente de VIS-03.

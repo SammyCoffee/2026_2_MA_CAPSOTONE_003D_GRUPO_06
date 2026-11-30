@@ -1,15 +1,17 @@
 # Fase 2 — Desarrollo e informe final del Proyecto APT
 
+[Índice maestro de evidencias](../INDICE_MAESTRO_EVIDENCIAS_CAPSTONE.md)
+
 ## Documentos principales de Fase 2
 
-1. [Informe Final Capstone — versión extensa de 20 apartados](Evidencias_Grupales/MPAZ_RFID_Informe_Final_Capstone_003D.docx) · [Versiones anteriores](Evidencias_Grupales/Historial_Borradores/README.md). [Índice de evidencias de Semana 16](Evidencias_Proyecto/Evidencias_Semana16/README.md).
+1. [Informe Final Capstone — redacción aprobada por el equipo](Evidencias_Grupales/MPAZ_RFID_Informe_Final_Capstone_003D.docx) · [Versiones anteriores](Evidencias_Grupales/Historial_Borradores/README.md). [Índice de evidencias de Semana 16](Evidencias_Proyecto/Evidencias_Semana16/README.md).
 2. [Guía de desarrollo 2.4 con anexos verificables](Evidencias_Grupales/2.4_GuiaEstudiante_Fase_2_DesarrolloProyecto_APT_MPAZ_RFID_ANEXOS_VERIFICABLES_REVISION.docx) · **Para revisión académica**.
 
 [Historial de borradores](Evidencias_Grupales/Historial_Borradores/README.md) · [Material de apoyo](Evidencias_Grupales/Material_de_Apoyo/README.md) · [Mapa de rutas y verificación](../MANIFIESTO_REORGANIZACION_FASE_2.md).
 
 ## Antecedentes de la organización académica
 
-Organización basada en el directorio del equipo y en las carpetas del ZIP de carga. **Disponible en esta rama no significa revisado ni aprobado.**
+Organización basada en el directorio del equipo y en las carpetas del ZIP de carga. La aprobación del equipo se aplica al Word vigente. Las revisiones docentes de otros entregables figuran en sus controles.
 
 [Control detallado de entregas](CONTROL_ENTREGAS_FASE_2.md) · [Revisión de formularios 2.1–2.4](REVISION_FORMULARIOS_2.1_A_2.4.md).
 
@@ -29,7 +31,7 @@ Los materiales 2.2 no son la autoevaluación oficial final marcada. Los formular
 - [Documentación](Evidencias_Proyecto/Evidencias_Documentacion/README.md): cuatro fichas de avance, dos PDF de apoyo visual y siete PNG de vista previa disponibles; revisión pendiente.
 - [Diagramas y guía visual](Evidencias_Proyecto/Evidencias_Documentacion/README_DIAGRAMAS.md): enlaces a los PDF y sus vistas previas.
 - [Sistema y aplicación](Evidencias_Proyecto/Evidencias_Sistema_Aplicacion/): evidencias parciales de comunicación, evento repetido y montaje disponibles; validación completa pendiente.
-- [Base de datos](Evidencias_Proyecto/Base_de_Datos/): tablas y consulta de demostración documentadas; esquema completo e integridad pendientes.
+- [Base de datos](Evidencias_Proyecto/Base_de_Datos/): tablas y consulta de demostración. La prueba temporal de integridad está registrada en [Semana 16](Evidencias_Proyecto/Evidencias_Semana16/README.md); la base institucional requiere verificación propia.
 - [Presentación del proyecto](Evidencias_Proyecto/Presentacion_Proyecto/): presentación de Fase 2 disponible para revisión.
 
 Los diagramas explican el diseño y el proceso; no acreditan por sí solos pruebas funcionales ejecutadas. [Plan de evidencias técnicas](Evidencias_Proyecto/PLAN_EVIDENCIAS_PENDIENTES.md).
@@ -39,7 +41,7 @@ Los diagramas explican el diseño y el proceso; no acreditan por sí solos prueb
 - Autoevaluaciones oficiales 2.2 de cada integrante.
 - Pauta 2.3 con evaluación real del docente; no incluida en el ZIP.
 - Planilla de evaluación de avance.
-- Revisión académica del Informe 2.6 del 18-11-2026 y planilla de evaluación final.
+- Revisión docente del informe vigente y planilla de evaluación final. El 2.6 previo está archivado.
 - Versiones inglesas de 2.4 y 2.6, optativas si el equipo decide realizarlas.
 
 Las plantillas oficiales recibidas no se dan por entregas completadas. Se mantienen los nombres `BORRADOR`, `HOJA_DE_APOYO` y `PARA_REVISION` del paquete.
@@ -88,7 +90,7 @@ El TXT original de terminal y su informe técnico se conservan en sus rutas exis
 |---|---|---|---|
 | Vista Lógica | [Abrir archivo](Evidencias_Proyecto/Evidencias_Documentacion/Vistas_4mas1/MPAZ_RFID_Formulario_Vista_Logica_003D_PARA_REVISION.docx) | [Revisión 09-11-2026](Evidencias_Proyecto/Evidencias_Documentacion/Vistas_4mas1/MPAZ_RFID_Formulario_Vista_Logica_003D_REVISION_2026-11-09.docx) | Para revisión académica |
 | Vista de Desarrollo | [Abrir archivo](Evidencias_Proyecto/Evidencias_Documentacion/Vistas_4mas1/MPAZ_RFID_Formulario_Vista_Desarrollo_003D_PARA_REVISION.docx) | [Revisión 09-11-2026](Evidencias_Proyecto/Evidencias_Documentacion/Vistas_4mas1/MPAZ_RFID_Formulario_Vista_Desarrollo_003D_REVISION_2026-11-09.docx) | Para revisión académica |
-| Informe Final Capstone | [Versiones anteriores](Evidencias_Grupales/Historial_Borradores/README.md) | [Informe Final Capstone — versión extensa de 20 apartados](Evidencias_Grupales/MPAZ_RFID_Informe_Final_Capstone_003D.docx) | Vigente |
+| Informe Final Capstone | [Versiones anteriores](Evidencias_Grupales/Historial_Borradores/README.md) | [Informe Final Capstone — redacción aprobada por el equipo](Evidencias_Grupales/MPAZ_RFID_Informe_Final_Capstone_003D.docx) | Vigente |
 | Presentación Fase 2 | [Abrir archivo](Evidencias_Proyecto/Presentacion_Proyecto/MPAZ_Fase2_Presentacion.pptx) | Original sin cambios | Para revisión académica |
 | Diario 3.1 de Samantha | [Abrir archivo](../Fase_3/Evidencias_Individuales/MPAZ_RFID_Diario_Reflexion_3_1_Samantha_Tapia_PARA_REVISION.docx) | Original sin cambios | Para revisión académica |
 | Presentación Final Capstone | [Versiones anteriores](../Fase_3/Evidencias_Grupales/Historial_Borradores) | [Presentación Final — enfoque docente para la defensa del 25 de noviembre de 2026](../Fase_3/Evidencias_Grupales/MPAZ_RFID_Grupo6_Presentacion_FINAL_ENFOQUE_DOCENTE_2026-11-25.pptx) | Vigente |
