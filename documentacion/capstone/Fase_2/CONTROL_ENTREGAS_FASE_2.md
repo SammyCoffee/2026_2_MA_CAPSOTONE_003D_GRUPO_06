@@ -22,7 +22,7 @@
 | `2.4_GuiaEstudiante_Fase_2_DesarrolloProyectoAPT.docx` (Español) | **Nueva versión con anexos verificables disponible; pendiente de revisión docente. Borrador anterior conservado** | Contiene resumen, monitoreo, evidencias y ajustes |
 | Versión 2.4 en inglés | **Optativa — no incorporada** | Solo si el equipo decide realizarla |
 | `PLANILLA DE EVALUACIÓN AVANCE FASE 2.xlsx` | **Pendiente** | No inventar valoraciones ni aprobación docente |
-| Informe Final 2.6 (Español) | **Para revisión académica** | [Word](Evidencias_Grupales/2.6_Informe_Final_MPAZ_RFID_003D_REVISION_ACADEMICA_2026-11-18.docx) · [PDF](Evidencias_Grupales/2.6_Informe_Final_MPAZ_RFID_003D_REVISION_ACADEMICA_2026-11-18.pdf) |
+| Informe Final Capstone (Español) | **Vigente para entrega académica** | [Word, 20 apartados](Evidencias_Grupales/MPAZ_RFID_Informe_Final_Capstone_003D.docx) · [Formulario 2.6 histórico](Evidencias_Grupales/Historial_Borradores/MPAZ_RFID_Informe_2_6_CORREGIDO_FINAL_2026-11-24.docx) |
 | Versión 2.6 en inglés | **Optativa — no incorporada** | Solo si el equipo decide realizarla |
 | `PLANILLA DE EVALUACIÓN FINAL FASE 2.xlsx` | **Pendiente** | No alterar puntuaciones oficiales |
 

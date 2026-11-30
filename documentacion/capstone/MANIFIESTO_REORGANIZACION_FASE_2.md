@@ -10,8 +10,8 @@ Estado académico: **Para revisión académica**.
 
 | Formato | Archivo | SHA-256 |
 | --- | --- | --- |
-| Word | [Informe Final 2.6](Fase_2/Evidencias_Grupales/2.6_Informe_Final_MPAZ_RFID_003D_REVISION_ACADEMICA_2026-11-18.docx) | `36a03bc444d89824c6c1ac397592757229ab2edaca8c7b6e509e35585182224e` |
-| PDF | [Informe Final 2.6](Fase_2/Evidencias_Grupales/2.6_Informe_Final_MPAZ_RFID_003D_REVISION_ACADEMICA_2026-11-18.pdf) | `8cf98af8e6cc4b90c9b642e3c908e0d9195e44c00347cf1ea2c71d8ef340a807` |
+| Word | [Informe Final 2.6](Fase_2/Evidencias_Grupales/Historial_Borradores/2.6_Informe_Final_MPAZ_RFID_003D_REVISION_ACADEMICA_2026-11-18.docx) | `36a03bc444d89824c6c1ac397592757229ab2edaca8c7b6e509e35585182224e` |
+| PDF | [Informe Final 2.6](Fase_2/Evidencias_Grupales/Historial_Borradores/2.6_Informe_Final_MPAZ_RFID_003D_REVISION_ACADEMICA_2026-11-18.pdf) | `8cf98af8e6cc4b90c9b642e3c908e0d9195e44c00347cf1ea2c71d8ef340a807` |
 
 [Evidencias de Semana 16](Fase_2/Evidencias_Proyecto/Evidencias_Semana16/README.md). Los hipervínculos a evidencias del Word y del PDF remiten al commit `2738be570539f2cf72a025ba7b9016814d53a2b6`.
 

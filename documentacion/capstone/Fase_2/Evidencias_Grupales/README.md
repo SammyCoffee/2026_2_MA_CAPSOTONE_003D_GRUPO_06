@@ -2,8 +2,10 @@
 
 ## Documentos principales de Fase 2
 
-1. [Informe Final 2.6 — versión corregida del 24 de noviembre de 2026](MPAZ_RFID_Informe_2_6_CORREGIDO_FINAL_2026-11-24.docx) · [Versiones anteriores](Historial_Borradores/README.md). [Índice de evidencias de Semana 16](../Evidencias_Proyecto/Evidencias_Semana16/README.md).
+1. [Informe Final Capstone — versión extensa de 20 apartados](MPAZ_RFID_Informe_Final_Capstone_003D.docx) · [Versiones anteriores](Historial_Borradores/README.md). [Índice de evidencias de Semana 16](../Evidencias_Proyecto/Evidencias_Semana16/README.md).
 2. [Guía de desarrollo 2.4 con anexos verificables](2.4_GuiaEstudiante_Fase_2_DesarrolloProyecto_APT_MPAZ_RFID_ANEXOS_VERIFICABLES_REVISION.docx) · **Para revisión académica**.
+
+El [formulario 2.6 de seis apartados](Historial_Borradores/MPAZ_RFID_Informe_2_6_CORREGIDO_FINAL_2026-11-24.docx) se conserva en el historial. El anexo A del informe extenso indica dónde se desarrolla cada requisito.
 
 [Historial de borradores](Historial_Borradores/README.md) · [Material de apoyo](Material_de_Apoyo/README.md) · [Mapa de rutas y verificación](../../MANIFIESTO_REORGANIZACION_FASE_2.md).
 
@@ -16,7 +18,7 @@ Los documentos se guardarán directamente aquí, de acuerdo con la tabla oficial
 | `2.4_GuiaEstudiante_Fase_2_DesarrolloProyectoAPT.docx` — Español | [Borrador disponible](Historial_Borradores/2.4_GuiaEstudiante_Fase_2_DesarrolloProyecto_APT_MPAZ_RFID_BORRADOR.docx); borrador histórico; nueva versión con anexos disponible, pendiente de revisión docente |
 | `2.4_GuiaEstudiante_Fase_2_DesarrolloProyectoAPT.docx` — Inglés | **Optativo**, pendiente si se decide hacer |
 | `PLANILLA DE EVALUACIÓN AVANCE FASE 2.xlsx` | Pendiente |
-| `2.6_GuiaEstudiante_Fase_2_Informe Final Proyecto APT.docx` — Español | Consultar la versión principal del 18-11-2026 al inicio de esta página |
+| `2.6_GuiaEstudiante_Fase_2_Informe Final Proyecto APT.docx` — Español | [Formulario completado del 24-11-2026](Historial_Borradores/MPAZ_RFID_Informe_2_6_CORREGIDO_FINAL_2026-11-24.docx), conservado como antecedente académico |
 | `2.6_GuiaEstudiante_Fase_2_Informe Final Proyecto APT.docx` — Inglés | **Optativo**, pendiente si se decide hacer |
 | `PLANILLA DE EVALUACIÓN FINAL FASE 2.xlsx` | Pendiente |
 
@@ -55,7 +57,7 @@ Se documentan tablas y consulta SQLite, comunicación ESP32–API y rechazo de e
 |---|---|---|---|
 | Vista Lógica | [Abrir archivo](../Evidencias_Proyecto/Evidencias_Documentacion/Vistas_4mas1/MPAZ_RFID_Formulario_Vista_Logica_003D_PARA_REVISION.docx) | [Revisión 09-11-2026](../Evidencias_Proyecto/Evidencias_Documentacion/Vistas_4mas1/MPAZ_RFID_Formulario_Vista_Logica_003D_REVISION_2026-11-09.docx) | Para revisión académica |
 | Vista de Desarrollo | [Abrir archivo](../Evidencias_Proyecto/Evidencias_Documentacion/Vistas_4mas1/MPAZ_RFID_Formulario_Vista_Desarrollo_003D_PARA_REVISION.docx) | [Revisión 09-11-2026](../Evidencias_Proyecto/Evidencias_Documentacion/Vistas_4mas1/MPAZ_RFID_Formulario_Vista_Desarrollo_003D_REVISION_2026-11-09.docx) | Para revisión académica |
-| Informe Final 2.6 | [Versiones anteriores](Historial_Borradores/README.md) | [Informe Final 2.6 — versión corregida del 24 de noviembre de 2026](MPAZ_RFID_Informe_2_6_CORREGIDO_FINAL_2026-11-24.docx) | Vigente |
+| Informe Final Capstone | [Versiones anteriores](Historial_Borradores/README.md) | [Informe Final Capstone — versión extensa de 20 apartados](MPAZ_RFID_Informe_Final_Capstone_003D.docx) | Vigente |
 | Presentación Fase 2 | [Abrir archivo](../Evidencias_Proyecto/Presentacion_Proyecto/MPAZ_Fase2_Presentacion.pptx) | Original sin cambios | Para revisión académica |
 | Diario 3.1 de Samantha | [Abrir archivo](../../Fase_3/Evidencias_Individuales/MPAZ_RFID_Diario_Reflexion_3_1_Samantha_Tapia_PARA_REVISION.docx) | Original sin cambios | Para revisión académica |
 | Presentación Final Capstone | [Versiones anteriores](../../Fase_3/Evidencias_Grupales/Historial_Borradores) | [Presentación Final — enfoque docente para la defensa del 25 de noviembre de 2026](../../Fase_3/Evidencias_Grupales/MPAZ_RFID_Grupo6_Presentacion_FINAL_ENFOQUE_DOCENTE_2026-11-25.pptx) | Vigente |
