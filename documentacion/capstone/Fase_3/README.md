@@ -2,7 +2,7 @@
 
 [Índice maestro de evidencias](../INDICE_MAESTRO_EVIDENCIAS_CAPSTONE.md)
 
-- [Individuales](Evidencias_Individuales/): diario 3.1 de Samantha disponible; Lucas pendiente.
+- [Individuales](Evidencias_Individuales/): diario 3.1 de Samantha disponible y dos borradores de Lucas pendientes de validación personal.
 - [Grupales](Evidencias_Grupales/). [Presentación oficial de defensa — cuatro diapositivas, dos minutos](Evidencias_Grupales/MPAZ_RFID_Capstone_4_Diapositivas_2_Minutos.pptx) · [Versiones anteriores](Evidencias_Grupales/Historial_Borradores).
 
 | Documento | Original conservado | Versión corregida | Estado |
@@ -14,7 +14,7 @@
 | Diario 3.1 de Samantha | [Abrir archivo](Evidencias_Individuales/MPAZ_RFID_Diario_Reflexion_3_1_Samantha_Tapia_PARA_REVISION.docx) | Original sin cambios | Para revisión académica |
 | Presentación Final Capstone | [Versiones anteriores](Evidencias_Grupales/Historial_Borradores) | [Presentación oficial de defensa — cuatro diapositivas, dos minutos](Evidencias_Grupales/MPAZ_RFID_Capstone_4_Diapositivas_2_Minutos.pptx) | Vigente |
 
-[Control académico vigente](../REVISION_ACADEMICA_2026-11-09.md); pautas oficiales y aprobación pendientes.
+[Antecedentes de revisión académica](../REVISION_ACADEMICA_2026-11-09.md).
 
 ## Actualización consolidada 17-11-2026
 
@@ -22,6 +22,19 @@ Versiones recibidas el 17-11-2026 para revisión académica. Se conservan todos 
 
 [Entregables vigentes, versiones anteriores y observaciones](../REVISION_INTEGRACION_2026-11-17.md). Los estados de fechas anteriores se conservan como historial.
 
+## Pautas oficiales de Duoc UC
+
+Material de consulta para Fase 3.
+
+- [3.1 · Diario de reflexión individual](Material_de_Apoyo/Pautas_Oficiales/3.1_APT122_DiarioReflexionFase3.docx).
+- [3.2 · Pauta de autoevaluación individual](Material_de_Apoyo/Pautas_Oficiales/3.2_APT122_AutoevaluacionFase3.docx).
+- [3.3 · Orientaciones para la presentación](Material_de_Apoyo/Pautas_Oficiales/3.3_Estudiante_Fase%203_Presentacion%20Proyecto%20APT.docx).
+- [3.4 · Evaluación sumativa a cargo de la comisión](Material_de_Apoyo/Pautas_Oficiales/3.4_APT122_Sumativa%20Fase3.pdf).
+
+[Manifiesto SHA-256 de las cuatro pautas y los dos borradores](SHA256_FASE3_2026-12-01.txt).
+
 ## Presentación del 2 de diciembre
 
-[Presentación oficial de 4 diapositivas](Evidencias_Grupales/MPAZ_RFID_Capstone_4_Diapositivas_2_Minutos.pptx) y [portada de defensa](../ENTREGA_DEFENSA_003D_GRUPO_06_2026-12-02.md). El diario 3.1 de Lucas tiene solo una [propuesta de apoyo](Evidencias_Individuales/README.md), pendiente de su validación; no es un entregable terminado.
+[Presentación oficial de 4 diapositivas](Evidencias_Grupales/MPAZ_RFID_Capstone_4_Diapositivas_2_Minutos.pptx) y [portada de defensa](../ENTREGA_DEFENSA_003D_GRUPO_06_2026-12-02.md).
+
+La presentación vigente tiene cuatro diapositivas y dura dos minutos. Las pautas 3.3 y 3.4 contemplan hasta 20 minutos incluyendo preguntas. La sumativa 3.4 pondera el 30 % de la nota final de la asignatura y exige exponer oralmente en inglés la problemática, la solución, el caso de uso y la arquitectura, repartidos equitativamente entre los integrantes. Falta confirmar con el profesor el tiempo, el formato y los requisitos de inglés aplicables a la defensa del 2 de diciembre.

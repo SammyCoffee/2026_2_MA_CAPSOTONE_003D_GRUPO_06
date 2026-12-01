@@ -6,8 +6,11 @@ Disponibles para revisión académica; no se certifica aprobación docente.
 
 [Revisión, verificación y pendientes](../../REVISION_ACADEMICA_2026-11-09.md)
 
-Diario de Samantha: primera persona conservada, sujeto a validación personal y pauta oficial 3.1. Diario individual de Lucas pendiente.
+El diario de Samantha conserva la primera persona y queda sujeto a validación personal y revisión con la pauta oficial 3.1.
 
-## Preparación de Lucas — no es aún un diario 3.1 aprobado
+## Borradores de Lucas pendientes de validación personal
 
-[Propuesta de diario 3.1 a partir de la reflexión ya incorporada al informe](Material_de_Apoyo/Lucas_Baeza_3_1_Diario_Reflexion_PROPUESTA.md). Lucas debe verificar el texto y completar personalmente la pauta individual antes de entregarla. La pauta oficial 3.1 no se localizó durante este cierre. La presentación de cuatro diapositivas es un entregable **grupal** distinto.
+- [Diario 3.1 de Lucas · propuesta en Word](Material_de_Apoyo/Lucas_Baeza_3_1_Diario_Reflexion_Fase3_BORRADOR_PARA_VALIDAR.docx). Lucas debe revisar y validar el diario antes de entregarlo como reflexión personal.
+- [Guía 3.2 de Lucas · preparación de la autoevaluación sin calificaciones](Material_de_Apoyo/Lucas_Baeza_3_2_Guia_Autoevaluacion_Fase3_PARA_VALIDAR.docx). Lucas debe seleccionar personalmente sus niveles al completar la pauta oficial 3.2.
+
+[Pautas oficiales 3.1 y 3.2](../README.md#pautas-oficiales-de-duoc-uc) · [Propuesta previa del diario 3.1](Material_de_Apoyo/Lucas_Baeza_3_1_Diario_Reflexion_PROPUESTA.md).

@@ -323,3 +323,16 @@ La columna «Ruta» corresponde al directorio desde `documentacion/capstone/`. E
 | LUCAS-1.2-APOYO | [Lucas_Baeza_1_2_Diario_Reflexion_PROPUESTA.md](Fase_1/Evidencias_Individuales/Material_de_Apoyo/Lucas_Baeza_1_2_Diario_Reflexion_PROPUESTA.md) | `Fase_1/Evidencias_Individuales/Material_de_Apoyo` | Propuesta documental de apoyo | 1 | — | — | Markdown | Pendiente | 12, 18 |
 | LUCAS-2.2-APOYO | [Lucas_Baeza_2_2_Autoevaluacion_PROPUESTA.md](Fase_2/Evidencias_Individuales/Material_de_Apoyo/Lucas_Baeza_2_2_Autoevaluacion_PROPUESTA.md) | `Fase_2/Evidencias_Individuales/Material_de_Apoyo` | Propuesta documental de apoyo | 2 | — | — | Markdown | Pendiente | 12, 18 |
 | LUCAS-3.1-APOYO | [Lucas_Baeza_3_1_Diario_Reflexion_PROPUESTA.md](Fase_3/Evidencias_Individuales/Material_de_Apoyo/Lucas_Baeza_3_1_Diario_Reflexion_PROPUESTA.md) | `Fase_3/Evidencias_Individuales/Material_de_Apoyo` | Propuesta documental de apoyo | 3 | — | — | Markdown | Pendiente | 12, 18 |
+
+## Material de consulta y preparación de Fase 3 · 01-12-2026
+
+| Documento | Estado |
+|---|---|
+| [3.1 · Diario de reflexión individual](Fase_3/Material_de_Apoyo/Pautas_Oficiales/3.1_APT122_DiarioReflexionFase3.docx) | Pauta oficial de consulta |
+| [3.2 · Pauta de autoevaluación individual](Fase_3/Material_de_Apoyo/Pautas_Oficiales/3.2_APT122_AutoevaluacionFase3.docx) | Pauta oficial de consulta |
+| [3.3 · Orientaciones para la presentación](Fase_3/Material_de_Apoyo/Pautas_Oficiales/3.3_Estudiante_Fase%203_Presentacion%20Proyecto%20APT.docx) | Pauta oficial de consulta |
+| [3.4 · Evaluación sumativa a cargo de la comisión](Fase_3/Material_de_Apoyo/Pautas_Oficiales/3.4_APT122_Sumativa%20Fase3.pdf) | Pauta oficial de consulta |
+| [Diario 3.1 de Lucas · propuesta en Word](Fase_3/Evidencias_Individuales/Material_de_Apoyo/Lucas_Baeza_3_1_Diario_Reflexion_Fase3_BORRADOR_PARA_VALIDAR.docx) | Borrador pendiente de validación personal |
+| [Guía 3.2 de Lucas · preparación de la autoevaluación sin calificaciones](Fase_3/Evidencias_Individuales/Material_de_Apoyo/Lucas_Baeza_3_2_Guia_Autoevaluacion_Fase3_PARA_VALIDAR.docx) | Borrador pendiente de validación personal |
+
+[Manifiesto SHA-256](Fase_3/SHA256_FASE3_2026-12-01.txt). [Diferencia de formato y duración pendiente de confirmación docente](Fase_3/README.md#presentación-del-2-de-diciembre).
