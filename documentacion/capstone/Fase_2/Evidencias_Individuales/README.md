@@ -22,3 +22,5 @@ El 2.1 se conserva como un único borrador grupal, respetando la estructura del 
 ## Preparación de Lucas — sin calificaciones supuestas
 
 [Propuesta de apoyo para autoevaluación 2.2 de Lucas](Material_de_Apoyo/Lucas_Baeza_2_2_Autoevaluacion_PROPUESTA.md), elaborada a partir de las tareas que se documentan en las fichas 02 y 04 y en el informe final. Lucas debe validar el texto y completar personalmente su formulario 2.2 y los niveles de logro antes de una entrega individual.
+
+La pauta 2.2 consta como recibida en el control histórico. Su plantilla original no se localizó en los archivos accesibles durante este cierre.

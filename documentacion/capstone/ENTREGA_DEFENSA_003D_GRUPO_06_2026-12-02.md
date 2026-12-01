@@ -1,38 +1,40 @@
-# Entrega de defensa — MPAZ RFID · 003D · Grupo 6
+# CAPSTONE APT122 — SISTEMA MPAZ RFID
 
-**Fecha de presentación:** miércoles 2 de diciembre de 2026. **Repositorio:** `2026_2_MA_CAPSOTONE_003D_GRUPO_06`. **Rama académica:** `capstone/organizacion-evidencias`.
+**Sección 003D — Grupo 06**
 
-## Mostrar primero a la comisión
+**Integrantes: Samantha Tapia y Lucas Baeza**
 
-| Orden | Entregable vigente | Estado |
+Defensa: miércoles 2 de diciembre de 2026 · Duoc UC, sede Maipú
+
+## Entrega vigente
+
+1. [Informe Final Capstone](Fase_2/Evidencias_Grupales/MPAZ_RFID_Informe_Final_Capstone_003D.docx) · redacción aprobada por el equipo.
+2. [Presentación Final](Fase_3/Evidencias_Grupales/MPAZ_RFID_Capstone_4_Diapositivas_2_Minutos.pptx) · cuatro diapositivas, dos minutos.
+3. [Evidencias del Proyecto](INDICE_MAESTRO_EVIDENCIAS_CAPSTONE.md#recorrido-recomendado-para-la-defensa).
+4. [Fichas de Iteración](Fase_2/Evidencias_Proyecto/Fichas_de_Iteracion/README.md) · 02–06 disponibles, 01 sin localizar.
+5. [Evidencias individuales y grupales](#evidencias-individuales-y-grupales).
+6. [Pendientes técnicos y académicos](#pendientes-técnicos-y-académicos).
+
+## Evidencias técnicas
+
+- [Arquitectura 4+1](Fase_2/Evidencias_Proyecto/Evidencias_Documentacion/Vistas_4mas1/README.md) · [diagramas UML](Fase_2/Evidencias_Proyecto/Evidencias_Documentacion/README_DIAGRAMAS.md) · [SQLite, capturas protegidas](Fase_2/Evidencias_Proyecto/Base_de_Datos/README.md) · [API Flask, d7e3f9a](https://github.com/SammyCoffee/2026_2_MA_CAPSOTONE_003D_GRUPO_06/blob/d7e3f9a/documentacion/tecnica/API.md).
+- [Semana 16](Fase_2/Evidencias_Proyecto/Evidencias_Semana16/README.md) · 61 casos Python, RFID simulado, roles y permisos, confirmación y persistencia SQLite, reportes y CSV.
+- [Candidato local dd7f7cc](Fase_2/Evidencias_Proyecto/Evidencias_Sistema_Aplicacion/Resultados_automatizados_68BE.txt) · 92 casos Python y recorridos Chromium. [Reapertura de la misma sesión tras recargar](Fase_2/Evidencias_Proyecto/Evidencias_Sistema_Aplicacion/DOC01_Reapertura_dd7f7cc.json) · [captura](Fase_2/Evidencias_Proyecto/Evidencias_Sistema_Aplicacion/DOC01_Reapertura_Chromium_dd7f7cc.png). Ensayos locales con datos ficticios.
+- [Montaje ESP32/PN532, copia protegida](Fase_2/Evidencias_Proyecto/Evidencias_Sistema_Aplicacion/HARDWARE_01_ESP32_PN532_Montaje_SANITIZADA.png) · [lectura física parcial, copia F03](Fase_2/Evidencias_Proyecto/Evidencias_Sistema_Aplicacion/Practica_2026-11-17/PRACTICA_F03_SANITIZADA_2026-11-17.png).
+
+## Evidencias individuales y grupales
+
+| Fase | Individuales | Grupales |
 |---|---|---|
-| 1 | [Informe Final Capstone, redacción estudiantil](Fase_2/Evidencias_Grupales/MPAZ_RFID_Informe_Final_Capstone_003D.docx) | Versión revisada y aprobada por el equipo; **no afirmar aprobación docente**. |
-| 2 | [Presentación oficial: 4 diapositivas, 2 minutos](Fase_3/Evidencias_Grupales/MPAZ_RFID_Capstone_4_Diapositivas_2_Minutos.pptx) | Vigente para defensa. |
-| 3 | [Índice maestro de evidencias](INDICE_MAESTRO_EVIDENCIAS_CAPSTONE.md) | Evidencias y documentación de las fases 1, 2 y 3. |
-| 4 | [Ficha de iteraciones 02–06](Fase_2/Evidencias_Proyecto/Fichas_de_Iteracion/README.md) | Disponibles; falta localizar la 01 y validar las fichas con el docente. |
+| 1 · Definición | [Autoevaluaciones y reflexiones](Fase_1/Evidencias_Individuales/README.md) | [Definición e idea del proyecto](Fase_1/Evidencias_Grupales/README.md) |
+| 2 · Desarrollo | [Autoevaluación y diario de avance](Fase_2/Evidencias_Individuales/README.md) | [Guía 2.4 e informe](Fase_2/Evidencias_Grupales/README.md) |
+| 3 · Cierre | [Reflexiones de cierre](Fase_3/Evidencias_Individuales/README.md) | [Presentación y versiones previas](Fase_3/Evidencias_Grupales/README.md) |
 
-## Evidencias técnicas prioritarias
+**Material de apoyo:** las propuestas y los borradores para completar pautas se conservan en `Material_de_Apoyo`. **Historial:** [informes anteriores](Fase_2/Evidencias_Grupales/Historial_Borradores/README.md) y [presentaciones anteriores](Fase_3/Evidencias_Grupales/Historial_Borradores/).
 
-- [Reapertura de la misma sesión docente tras recargar](Fase_2/Evidencias_Proyecto/Evidencias_Sistema_Aplicacion/DOC01_Reapertura_dd7f7cc.json) y [captura de Chromium](Fase_2/Evidencias_Proyecto/Evidencias_Sistema_Aplicacion/DOC01_Reapertura_Chromium_dd7f7cc.png): **comprobación en entorno local, con SQLite temporal y datos ficticios**.
-- [Pruebas de Semana 16](Fase_2/Evidencias_Proyecto/Evidencias_Semana16/README.md): 61 pruebas Python y resultados de API/SQLite, con limitaciones documentadas.
-- [Pruebas posteriores del candidato local](Fase_2/Evidencias_Proyecto/Evidencias_Sistema_Aplicacion/Resultados_automatizados_68BE.txt): 92 pruebas Python y recorridos Chromium; no equivalen a piloto escolar.
-- [Hardware y prueba física sanitizada](Fase_2/Evidencias_Proyecto/Evidencias_Sistema_Aplicacion/README.md): montaje y respuesta HTTP parcial. Correlación física hasta SQLite pendiente.
+## Pendientes técnicos y académicos
 
-## No presentar como documentos finales
-
-Los contenidos de `Historial_Borradores/` y `Material_de_Apoyo/`, así como archivos rotulados `BORRADOR` o `PARA_REVISION`, **no son entregables aprobados**. Se conservan por trazabilidad y para completar formularios cuando corresponda. No eliminarlos ni convertirlos en finales por renombrarlos.
-
-## Control de pendientes académicos
-
-| Pendiente | Acción responsable |
-|---|---|
-| Ficha de Iteración 01 | No localizada; buscar original, no inventarla. |
-| Lucas 1.1 y 1.2 (Fase 1) | [Propuestas de apoyo](Fase_1/Evidencias_Individuales/README.md); Lucas debe validarlas y completar sus formularios. |
-| Lucas 2.2 (Fase 2) | [Propuesta de apoyo](Fase_2/Evidencias_Individuales/README.md), sin notas atribuidas. |
-| Lucas 3.1 (Fase 3) | [Reflexión de respaldo y propuesta](Fase_3/Evidencias_Individuales/README.md); aprobación personal pendiente. |
-| Autoevaluaciones individuales y evaluaciones del docente | Completar únicamente por sus autores responsables, conforme a la pauta. |
-| Guías y archivos grupales etiquetados para revisión | Revisión académica pendiente, salvo los dos entregables oficiales indicados arriba. |
-
-**Seguridad:** el repositorio es público. Algunas capturas históricas originales contienen datos de entorno o identificadores. Consultar las versiones sanitizadas y el [control de privacidad](RECOMENDACION_HISTORICOS_PRIVACIDAD_2026-11-17.md); la exposición de originales requiere tratamiento adicional.
-
-**Alcance del proyecto:** el cierre del recorrido docente está comprobado en un ensayo local. Siguen pendientes la correlación física RFID→SQLite, funcionamiento offline del ESP32, reglas institucionales y piloto escolar.
+- **Validación personal de Lucas.** Borradores Word [1.1](Fase_1/Evidencias_Individuales/Material_de_Apoyo/Lucas_Baeza_1_1_Autoevaluacion_BORRADOR.docx) y [1.2](Fase_1/Evidencias_Individuales/Material_de_Apoyo/Lucas_Baeza_1_2_Diario_Reflexion_BORRADOR.docx). Propuestas de apoyo [2.2](Fase_2/Evidencias_Individuales/Material_de_Apoyo/Lucas_Baeza_2_2_Autoevaluacion_PROPUESTA.md) y [3.1](Fase_3/Evidencias_Individuales/Material_de_Apoyo/Lucas_Baeza_3_1_Diario_Reflexion_PROPUESTA.md), con plantillas originales sin localizar en este cierre. Lucas debe revisar sus respuestas y completar los campos personales, niveles y firma que apliquen.
+- **Revisión académica.** Ficha 01 sin localizar. Las fichas disponibles, la guía 2.4 y los formularios rotulados para revisión conservan su estado en los índices por fase. La aprobación del equipo corresponde a los archivos indicados como vigentes.
+- **Validación técnica.** Quedan pendientes la correlación física RFID hasta SQLite, la retención offline del firmware, las reglas institucionales de calendario y el piloto escolar.
+- **Privacidad.** Los originales históricos expuestos siguen identificados en el [control de privacidad y copias protegidas](RECOMENDACION_HISTORICOS_PRIVACIDAD_2026-11-17.md). Para la defensa se enlazan las imágenes protegidas.

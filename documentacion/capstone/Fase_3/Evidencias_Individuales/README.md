@@ -10,4 +10,4 @@ Diario de Samantha: primera persona conservada, sujeto a validación personal y 
 
 ## Preparación de Lucas — no es aún un diario 3.1 aprobado
 
-[Propuesta de diario 3.1 a partir de la reflexión ya incorporada al informe](Material_de_Apoyo/Lucas_Baeza_3_1_Diario_Reflexion_PROPUESTA.md). Lucas debe verificar el texto y completar personalmente la pauta individual antes de entregarla. La presentación de cuatro diapositivas es un entregable **grupal** distinto.
+[Propuesta de diario 3.1 a partir de la reflexión ya incorporada al informe](Material_de_Apoyo/Lucas_Baeza_3_1_Diario_Reflexion_PROPUESTA.md). Lucas debe verificar el texto y completar personalmente la pauta individual antes de entregarla. La pauta oficial 3.1 no se localizó durante este cierre. La presentación de cuatro diapositivas es un entregable **grupal** distinto.

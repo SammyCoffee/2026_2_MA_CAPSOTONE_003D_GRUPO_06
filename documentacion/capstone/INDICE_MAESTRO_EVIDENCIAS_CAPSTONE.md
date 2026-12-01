@@ -7,9 +7,11 @@ Sistema MPAZ RFID · Duoc UC, sede Maipú · APT122 · Sección 003D · Grupo 6.
 - [Presentación vigente de defensa](Fase_3/Evidencias_Grupales/MPAZ_RFID_Capstone_4_Diapositivas_2_Minutos.pptx)
 - [Fase 1](Fase_1/README.md) · [Fase 2](Fase_2/README.md) · [Fase 3](Fase_3/README.md)
 
-El inventario previo, tomado desde `ef99f86`, registró **204 archivos**. El inventario actualizado para la defensa registra **212 archivos** del árbol Capstone, incluidos entregables, datos de prueba, índices y controles, sin contar este índice. Se mantuvieron las ubicaciones y la separación de entregables individuales. Enlaces relativos dentro de esta rama y referencias por SHA para fuentes técnicas externas al árbol documental.
+El inventario previo, tomado desde `ef99f86`, registró **204 archivos**. El inventario actualizado para la defensa registra **219 archivos** del árbol Capstone, incluidos entregables, datos de prueba, índices y controles, sin contar este índice. Se mantuvieron las ubicaciones y la separación de entregables individuales. Enlaces relativos dentro de esta rama y referencias por SHA para fuentes técnicas externas al árbol documental.
 
 **Estados.** Comprobado indica un resultado acotado al ambiente de prueba o una entrega documental verificada. Histórico conserva la fecha o el contexto de origen. Parcial indica cobertura incompleta. Pendiente indica falta de evidencia suficiente. Un guion indica que el metadato no quedó acreditado. El resultado local no acredita operación escolar.
+
+[Abrir portada académica del Grupo 06](ENTREGA_DEFENSA_003D_GRUPO_06_2026-12-02.md).
 
 ## Recorrido recomendado para la defensa
 
@@ -314,3 +316,10 @@ La columna «Ruta» corresponde al directorio desde `documentacion/capstone/`. E
 | G-077 | [REVISION_INTEGRACION_2026-11-17.md](REVISION_INTEGRACION_2026-11-17.md) | `.` | Referencia documental de capstone | Transversal | 2026-11-17 (archivo) | — | Guía, índice o control | Histórico | 12–16, 18, 20 |
 | G-078 | [SHA256_ENTREGA_2026-11-17.txt](SHA256_ENTREGA_2026-11-17.txt) | `.` | Referencia documental de capstone | Transversal | 2026-11-17 (archivo) | — | Registro de texto | Histórico | 12–16, 18, 20 |
 | G-079 | [SHA256_PRACTICA_2026-11-17.txt](SHA256_PRACTICA_2026-11-17.txt) | `.` | Referencia documental de capstone | Transversal | 2026-11-17 (archivo) | — | Registro de texto | Histórico | 12–16, 18, 20 |
+| APT-PORTADA | [ENTREGA_DEFENSA_003D_GRUPO_06_2026-12-02.md](ENTREGA_DEFENSA_003D_GRUPO_06_2026-12-02.md) | `.` | Portada vigente de defensa | Transversal | 02-12-2026 (defensa) | — | Índice | Comprobado | 12, 18 |
+| LUCAS-1.1-WORD | [Lucas_Baeza_1_1_Autoevaluacion_BORRADOR.docx](Fase_1/Evidencias_Individuales/Material_de_Apoyo/Lucas_Baeza_1_1_Autoevaluacion_BORRADOR.docx) | `Fase_1/Evidencias_Individuales/Material_de_Apoyo` | Borrador para revisión personal | 1 | — | — | Word | Pendiente | 12, 18 |
+| LUCAS-1.1-APOYO | [Lucas_Baeza_1_1_Autoevaluacion_PROPUESTA.md](Fase_1/Evidencias_Individuales/Material_de_Apoyo/Lucas_Baeza_1_1_Autoevaluacion_PROPUESTA.md) | `Fase_1/Evidencias_Individuales/Material_de_Apoyo` | Propuesta documental de apoyo | 1 | — | — | Markdown | Pendiente | 12, 18 |
+| LUCAS-1.2-WORD | [Lucas_Baeza_1_2_Diario_Reflexion_BORRADOR.docx](Fase_1/Evidencias_Individuales/Material_de_Apoyo/Lucas_Baeza_1_2_Diario_Reflexion_BORRADOR.docx) | `Fase_1/Evidencias_Individuales/Material_de_Apoyo` | Borrador para revisión personal | 1 | — | — | Word | Pendiente | 12, 18 |
+| LUCAS-1.2-APOYO | [Lucas_Baeza_1_2_Diario_Reflexion_PROPUESTA.md](Fase_1/Evidencias_Individuales/Material_de_Apoyo/Lucas_Baeza_1_2_Diario_Reflexion_PROPUESTA.md) | `Fase_1/Evidencias_Individuales/Material_de_Apoyo` | Propuesta documental de apoyo | 1 | — | — | Markdown | Pendiente | 12, 18 |
+| LUCAS-2.2-APOYO | [Lucas_Baeza_2_2_Autoevaluacion_PROPUESTA.md](Fase_2/Evidencias_Individuales/Material_de_Apoyo/Lucas_Baeza_2_2_Autoevaluacion_PROPUESTA.md) | `Fase_2/Evidencias_Individuales/Material_de_Apoyo` | Propuesta documental de apoyo | 2 | — | — | Markdown | Pendiente | 12, 18 |
+| LUCAS-3.1-APOYO | [Lucas_Baeza_3_1_Diario_Reflexion_PROPUESTA.md](Fase_3/Evidencias_Individuales/Material_de_Apoyo/Lucas_Baeza_3_1_Diario_Reflexion_PROPUESTA.md) | `Fase_3/Evidencias_Individuales/Material_de_Apoyo` | Propuesta documental de apoyo | 3 | — | — | Markdown | Pendiente | 12, 18 |
