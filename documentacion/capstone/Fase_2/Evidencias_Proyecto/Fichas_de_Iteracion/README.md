@@ -1,6 +1,6 @@
 # Fichas de Iteración — MPAZ RFID
 
-Sección 003D · Organización 04-11-2026 · Grupo oficial pendiente de confirmar.
+Sección 003D · Organización 04-11-2026 · Grupo 6 confirmado. La Ficha 01 continúa sin localizarse; no sustituirla por otra.
 
 | Ficha | Archivo | Estado |
 |---|---|---|

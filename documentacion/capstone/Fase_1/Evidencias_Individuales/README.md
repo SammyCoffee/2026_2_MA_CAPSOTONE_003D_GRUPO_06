@@ -11,3 +11,10 @@ Usar apellido y nombre reales en el archivo individual. Si el equipo tiene dos i
 ## Borrador de apoyo 1.1
 
 Se agregó [BORRADOR_1.1_AutoevaluacionCompetenciasFase1.md](Material_de_Apoyo/BORRADOR_1.1_AutoevaluacionCompetenciasFase1.md), con una propuesta de reflexión en primera persona basada en el trabajo de software del proyecto. **Es un material auxiliar** y no sustituye el [DOCX individual ya subido por Samantha](Tapia_Samantha_1.1_APT122_AutoevaluacionCompetenciasFase1.docx). Se recomienda mantener como evidencias definitivas únicamente los formularios individuales revisados.
+
+## Preparación de Lucas — sin presentar aún como entrega individual
+
+- [Propuesta de autoevaluación 1.1](Material_de_Apoyo/Lucas_Baeza_1_1_Autoevaluacion_PROPUESTA.md)
+- [Propuesta de diario de reflexión 1.2](Material_de_Apoyo/Lucas_Baeza_1_2_Diario_Reflexion_PROPUESTA.md)
+
+Ambos textos se basan en el informe y fichas del equipo, pero **requieren revisión y aprobación personal de Lucas**. No sustituyen los formularios oficiales; faltan las valoraciones y firma que solo él puede aportar.

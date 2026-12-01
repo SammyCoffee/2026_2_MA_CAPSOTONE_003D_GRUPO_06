@@ -40,3 +40,7 @@ Los entregables oficiales (DOCX/PPTX) se guardan directamente en `Evidencias_Ind
 ## Revisión de formato e inglés (versión de apoyo)
 
 Se prepararon [abstracts español/inglés y borradores de conclusión y reflexión de Samantha](../Fase_2/Evidencias_Grupales/Material_de_Apoyo/ANEXO_BILINGUE_MPAZ_RFID.md). Este material **no acredita** que las guías 1.5 o 2.4 cumplan todavía con todos los requisitos formales: antes debe confirmarse con el docente dónde incorporarlo y Lucas debe revisar/redactar su contribución individual.
+
+## Revisión de entrega — 02-12-2026
+
+Para Lucas hay [dos propuestas en Material de Apoyo](Evidencias_Individuales/README.md), **no dos entregables individuales finalizados**. Las evaluaciones formativas corresponden al docente y no deben rellenarse en su nombre. La [portada de defensa](../ENTREGA_DEFENSA_003D_GRUPO_06_2026-12-02.md) identifica únicamente lo que se debe mostrar.

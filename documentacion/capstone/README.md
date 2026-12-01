@@ -70,3 +70,7 @@ Los apartados fechados 09-11-2026 y anteriores registran antecedentes histórico
 La evidencia 61 métodos Python + tres scripts JavaScript corresponde a `audit/seguridad-continuidad-20261116`, commit `4268d50`, en entornos aislados; incluye cinco caracterizaciones de defectos abiertos. No acredita fusión en `main`, despliegue escolar, prueba física integral ESP32/PN532 ni QA visual del sistema.
 
 Pendientes: competencias y áreas de desempeño oficiales, grupo, reflexiones individuales, calendario de 18 semanas, autorías históricas y revisión docente. La portada y las referencias del informe extenso fueron corregidas; se mantienen los marcadores académicos pendientes. Ver validación final en el índice.
+
+## Acceso rápido para la defensa del 2 de diciembre
+
+**[Ver solamente los entregables vigentes y el estado real de las evidencias](ENTREGA_DEFENSA_003D_GRUPO_06_2026-12-02.md)**. La documentación de seguimiento e históricos que aparece más abajo no equivale a entregables finales ni a aprobación docente.

@@ -18,3 +18,7 @@ El 2.1 se conserva como un único borrador grupal, respetando la estructura del 
 - [Revisión provisional de indicadores de Samantha](Material_de_Apoyo/REVISION_NIVELES_2.2_SAMANTHA.md).
 - [Revisión de formularios 2.1–2.4](../REVISION_FORMULARIOS_2.1_A_2.4.md).
 - [Control general](../CONTROL_ENTREGAS_FASE_2.md).
+
+## Preparación de Lucas — sin calificaciones supuestas
+
+[Propuesta de apoyo para autoevaluación 2.2 de Lucas](Material_de_Apoyo/Lucas_Baeza_2_2_Autoevaluacion_PROPUESTA.md), elaborada a partir de las tareas que se documentan en las fichas 02 y 04 y en el informe final. Lucas debe validar el texto y completar personalmente su formulario 2.2 y los niveles de logro antes de una entrega individual.

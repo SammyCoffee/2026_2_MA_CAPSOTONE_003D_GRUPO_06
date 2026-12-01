@@ -20,3 +20,7 @@ Proyecto Capstone APT122 de Ingeniería en Informática, Duoc UC. Plataforma par
 ## Evidencias Capstone — sección 003D
 
 [Índice de fichas 01–06](documentacion/capstone/Fase_2/Evidencias_Proyecto/Fichas_de_Iteracion/README.md) · [Conformidad Duoc y pendientes](documentacion/capstone/INFORME_CONFORMIDAD_DUOC_2026-11-04.md).
+
+## Entrega académica — miércoles 02-12-2026
+
+**[Abrir la portada de la entrega oficial del Grupo 6](documentacion/capstone/ENTREGA_DEFENSA_003D_GRUPO_06_2026-12-02.md)**: informe final, presentación de dos minutos y evidencias clave. Los borradores y materiales de apoyo se consultan aparte.

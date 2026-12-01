@@ -102,3 +102,7 @@ El TXT original de terminal y su informe técnico se conservan en sus rutas exis
 Versiones recibidas el 17-11-2026 para revisión académica. Se conservan todos los originales y borradores anteriores. «OFICIAL» identifica la plantilla del Informe 2.6; sus campos pendientes y la aprobación docente siguen abiertos.
 
 [Entregables vigentes, versiones anteriores y observaciones](../REVISION_INTEGRACION_2026-11-17.md). Los estados de fechas anteriores se conservan como historial.
+
+## Para la presentación del miércoles
+
+Mostrar el [informe final oficial](Evidencias_Grupales/MPAZ_RFID_Informe_Final_Capstone_003D.docx) y el [índice de evidencias](../INDICE_MAESTRO_EVIDENCIAS_CAPSTONE.md). Los formularios 2.1 y 2.2 en revisión, las guías históricas y los materiales de apoyo **no se deben anunciar como documentos finales**. [Control de entrega](../ENTREGA_DEFENSA_003D_GRUPO_06_2026-12-02.md).
