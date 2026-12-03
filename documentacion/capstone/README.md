@@ -54,7 +54,7 @@ Disponibles los borradores Word 2.1 y 2.4, dos materiales de apoyo 2.2 y los dia
 | Vista de Desarrollo | [Abrir archivo](Fase_2/Evidencias_Proyecto/Evidencias_Documentacion/Vistas_4mas1/MPAZ_RFID_Formulario_Vista_Desarrollo_003D_PARA_REVISION.docx) | [Revisión 09-11-2026](Fase_2/Evidencias_Proyecto/Evidencias_Documentacion/Vistas_4mas1/MPAZ_RFID_Formulario_Vista_Desarrollo_003D_REVISION_2026-11-09.docx) | Para revisión académica |
 | Informe Final Capstone | [Versiones anteriores](Fase_2/Evidencias_Grupales/Historial_Borradores/README.md) | [Informe Final Capstone — redacción aprobada por el equipo](Fase_2/Evidencias_Grupales/MPAZ_RFID_Informe_Final_Capstone_003D.docx) | Vigente |
 | Presentación Fase 2 | [Abrir archivo](Fase_2/Evidencias_Proyecto/Presentacion_Proyecto/MPAZ_Fase2_Presentacion.pptx) | Original sin cambios | Para revisión académica |
-| Diario 3.1 de Samantha | [Abrir archivo](Fase_3/Evidencias_Individuales/MPAZ_RFID_Diario_Reflexion_3_1_Samantha_Tapia_PARA_REVISION.docx) | Original sin cambios | Para revisión académica |
+| Word individuales de Fase 3 | [Material de trabajo anterior](Fase_3/Evidencias_Individuales/README.md#material-de-trabajo-anterior) | [Cuatro Word académicos preparados](Fase_3/Evidencias_Individuales/README.md#word-académicos-preparados) | Pendiente de validación personal |
 | Presentación Final Capstone | [Versiones anteriores](Fase_3/Evidencias_Grupales/Historial_Borradores) | [Presentación oficial de defensa — cuatro diapositivas, dos minutos](Fase_3/Evidencias_Grupales/MPAZ_RFID_Capstone_4_Diapositivas_2_Minutos.pptx) | Vigente |
 
 [Revisión académica, correcciones y pendientes](REVISION_ACADEMICA_2026-11-09.md) — Disponible para revisión; no implica aprobación docente.

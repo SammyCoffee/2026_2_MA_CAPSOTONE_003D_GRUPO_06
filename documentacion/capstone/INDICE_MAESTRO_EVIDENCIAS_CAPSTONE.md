@@ -7,7 +7,7 @@ Sistema MPAZ RFID · Duoc UC, sede Maipú · APT122 · Sección 003D · Grupo 6.
 - [Presentación vigente de defensa](Fase_3/Evidencias_Grupales/MPAZ_RFID_Capstone_4_Diapositivas_2_Minutos.pptx)
 - [Fase 1](Fase_1/README.md) · [Fase 2](Fase_2/README.md) · [Fase 3](Fase_3/README.md)
 
-El inventario previo, tomado desde `ef99f86`, registró **204 archivos**. El inventario de la preparación de la defensa registró **219 archivos**. La rama contiene **226 archivos** del árbol Capstone, incluidos entregables, datos de prueba, índices y controles, sin contar este índice. Se mantuvieron las ubicaciones y la separación de entregables individuales. Enlaces relativos dentro de esta rama y referencias por SHA para fuentes técnicas externas al árbol documental.
+El inventario previo, tomado desde `ef99f86`, registró **204 archivos**. El inventario de la preparación de la defensa registró **219 archivos**. La rama contiene **230 archivos** del árbol Capstone, incluidos entregables, datos de prueba, índices y controles, sin contar este índice. Se mantuvieron las ubicaciones y la separación de entregables individuales. Enlaces relativos dentro de esta rama y referencias por SHA para fuentes técnicas externas al árbol documental.
 
 **Estados.** Comprobado indica un resultado acotado al ambiente de prueba o una entrega documental verificada. Histórico conserva la fecha o el contexto de origen. Parcial indica cobertura incompleta. Pendiente indica falta de evidencia suficiente. Un guion indica que el metadato no quedó acreditado. El resultado local no acredita operación escolar.
 
@@ -26,7 +26,7 @@ El inventario previo, tomado desde `ef99f86`, registró **204 archivos**. El inv
 | Hardware | [F03 sanitizada](Fase_2/Evidencias_Proyecto/Evidencias_Sistema_Aplicacion/Practica_2026-11-17/PRACTICA_F03_SANITIZADA_2026-11-17.png) y [montaje ESP32/PN532 sanitizado](Fase_2/Evidencias_Proyecto/Evidencias_Sistema_Aplicacion/HARDWARE_01_ESP32_PN532_Montaje_SANITIZADA.png). HTTP 200 de lectura física histórica. Correlación con una fila SQLite y retención offline del firmware pendientes. |
 | Administración y exportación | Paso 65 en el informe; [Semana 16, E06/E09/E10](Fase_2/Evidencias_Proyecto/Evidencias_Semana16/README.md); [68BE](Fase_2/Evidencias_Proyecto/Evidencias_Sistema_Aplicacion/Resultados_automatizados_68BE.txt). El CSV de E09 contiene una fila ficticia; el de E10 solo cabecera tras reiniciar. |
 | Calendario | [CAL-01 a CAL-05 en E14](Fase_2/Evidencias_Proyecto/Evidencias_Semana16/README.md). Las cinco caracterizaciones mantienen su alcance histórico. El cierre tardío tiene un escenario posterior ensayado en 68BE. Las reglas escolares y la conciliación semanal siguen pendientes. |
-| Entregables individuales | [Fase 1](Fase_1/Evidencias_Individuales/README.md) · [Fase 2](Fase_2/Evidencias_Individuales/README.md) · [Fase 3](Fase_3/Evidencias_Individuales/README.md). En Fase 3 siguen pendientes de localizar los cuatro Word académicos. El diario de trabajo de Samantha y los documentos de apoyo de Lucas requieren validación personal. |
+| Entregables individuales | [Fase 1](Fase_1/Evidencias_Individuales/README.md) · [Fase 2](Fase_2/Evidencias_Individuales/README.md) · [Fase 3](Fase_3/Evidencias_Individuales/README.md). Los cuatro Word académicos de Fase 3 están preparados y pendientes de validación personal por sus autores. |
 
 ## Referencias técnicas por versión
 
@@ -301,7 +301,7 @@ La columna «Ruta» corresponde al directorio desde `documentacion/capstone/`. E
 | APT-PPT | [MPAZ_RFID_Capstone_4_Diapositivas_2_Minutos.pptx](Fase_3/Evidencias_Grupales/MPAZ_RFID_Capstone_4_Diapositivas_2_Minutos.pptx) | `Fase_3/Evidencias_Grupales` | Presentación oficial de defensa, cuatro diapositivas | 3 | — | Versión de dos minutos | Presentación | Comprobado | 12, 17, 18 |
 | APT-PPT-ANT | [MPAZ_RFID_Grupo6_Presentacion_FINAL_ENFOQUE_DOCENTE_2026-11-25.pptx](Fase_3/Evidencias_Grupales/Historial_Borradores/MPAZ_RFID_Grupo6_Presentacion_FINAL_ENFOQUE_DOCENTE_2026-11-25.pptx) | `Fase_3/Evidencias_Grupales/Historial_Borradores` | Presentación anterior de defensa, conservada íntegra | 3 | 25-11-2026 | — | Presentación | Histórico | 12, 17, 18 |
 | G-064 | [README.md](Fase_3/Evidencias_Grupales/README.md) | `Fase_3/Evidencias_Grupales` | Referencia documental de evidencias grupales | 3 | — | — | Guía, índice o control | Histórico | 12–16, 18, 20 |
-| G-065 | [MPAZ_RFID_Diario_Reflexion_3_1_Samantha_Tapia_PARA_REVISION.docx](Fase_3/Evidencias_Individuales/MPAZ_RFID_Diario_Reflexion_3_1_Samantha_Tapia_PARA_REVISION.docx) | `Fase_3/Evidencias_Individuales` | Entregable o apoyo de evaluación y reflexión | 3 | — | — | Word | Histórico | 12–16, 18, 20 |
+| G-065 | [MPAZ_RFID_Diario_Reflexion_3_1_Samantha_Tapia_PARA_REVISION.docx](Fase_3/Evidencias_Individuales/MPAZ_RFID_Diario_Reflexion_3_1_Samantha_Tapia_PARA_REVISION.docx) | `Fase_3/Evidencias_Individuales` | Diario de trabajo anterior a la pauta 3.1 | 3 | — | — | Word | Histórico | 12–16, 18, 20 |
 | G-066 | [README.md](Fase_3/Evidencias_Individuales/README.md) | `Fase_3/Evidencias_Individuales` | Referencia documental de evidencias individuales | 3 | — | — | Guía, índice o control | Histórico | 12–16, 18, 20 |
 | G-067 | [README.md](Fase_3/README.md) | `Fase_3` | Referencia documental de fase 3 | 3 | — | — | Guía, índice o control | Histórico | 12–16, 18, 20 |
 | G-068 | [INFORME_CONFORMIDAD_DUOC_2026-11-04.md](INFORME_CONFORMIDAD_DUOC_2026-11-04.md) | `.` | Material de entregables académicos | Transversal | 2026-11-04 (archivo) | — | Guía, índice o control | Histórico | 12–16, 18, 20 |
@@ -324,6 +324,15 @@ La columna «Ruta» corresponde al directorio desde `documentacion/capstone/`. E
 | LUCAS-2.2-APOYO | [Lucas_Baeza_2_2_Autoevaluacion_PROPUESTA.md](Fase_2/Evidencias_Individuales/Material_de_Apoyo/Lucas_Baeza_2_2_Autoevaluacion_PROPUESTA.md) | `Fase_2/Evidencias_Individuales/Material_de_Apoyo` | Propuesta documental de apoyo | 2 | — | — | Markdown | Pendiente | 12, 18 |
 | LUCAS-3.1-APOYO | [Lucas_Baeza_3_1_Diario_Reflexion_PROPUESTA.md](Fase_3/Evidencias_Individuales/Material_de_Apoyo/Lucas_Baeza_3_1_Diario_Reflexion_PROPUESTA.md) | `Fase_3/Evidencias_Individuales/Material_de_Apoyo` | Propuesta documental de apoyo | 3 | — | — | Markdown | Pendiente | 12, 18 |
 
+## Word académicos de Fase 3
+
+| Documento | Estado |
+|---|---|
+| [Tapia_Samantha_3.1_APT122_DiarioReflexionFase3.docx](Fase_3/Evidencias_Individuales/Tapia_Samantha_3.1_APT122_DiarioReflexionFase3.docx) | Pendiente de validación personal |
+| [Tapia_Samantha_3.2_APT122_AutoevaluacionFase3.docx](Fase_3/Evidencias_Individuales/Tapia_Samantha_3.2_APT122_AutoevaluacionFase3.docx) | Pendiente de validación personal |
+| [Baeza_Lucas_3.1_APT122_DiarioReflexionFase3.docx](Fase_3/Evidencias_Individuales/Baeza_Lucas_3.1_APT122_DiarioReflexionFase3.docx) | Pendiente de validación personal |
+| [Baeza_Lucas_3.2_APT122_AutoevaluacionFase3.docx](Fase_3/Evidencias_Individuales/Baeza_Lucas_3.2_APT122_AutoevaluacionFase3.docx) | Pendiente de validación personal |
+
 ## Material de consulta y preparación de Fase 3 · 01-12-2026
 
 | Documento | Estado |
@@ -332,7 +341,7 @@ La columna «Ruta» corresponde al directorio desde `documentacion/capstone/`. E
 | [3.2 · Pauta de autoevaluación individual](Fase_3/Material_de_Apoyo/Pautas_Oficiales/3.2_APT122_AutoevaluacionFase3.docx) | Pauta oficial de consulta |
 | [3.3 · Orientaciones para la presentación](Fase_3/Material_de_Apoyo/Pautas_Oficiales/3.3_Estudiante_Fase%203_Presentacion%20Proyecto%20APT.docx) | Pauta oficial de consulta |
 | [3.4 · Evaluación sumativa a cargo de la comisión](Fase_3/Material_de_Apoyo/Pautas_Oficiales/3.4_APT122_Sumativa%20Fase3.pdf) | Pauta oficial de consulta |
-| [Diario 3.1 de Lucas · propuesta en Word](Fase_3/Evidencias_Individuales/Material_de_Apoyo/Lucas_Baeza_3_1_Diario_Reflexion_Fase3_BORRADOR_PARA_VALIDAR.docx) | Borrador pendiente de validación personal |
-| [Guía 3.2 de Lucas · preparación de la autoevaluación sin calificaciones](Fase_3/Evidencias_Individuales/Material_de_Apoyo/Lucas_Baeza_3_2_Guia_Autoevaluacion_Fase3_PARA_VALIDAR.docx) | Borrador pendiente de validación personal |
+| [Diario 3.1 de Lucas · propuesta en Word](Fase_3/Evidencias_Individuales/Material_de_Apoyo/Lucas_Baeza_3_1_Diario_Reflexion_Fase3_BORRADOR_PARA_VALIDAR.docx) | Material de trabajo anterior |
+| [Guía 3.2 de Lucas · preparación de la autoevaluación sin calificaciones](Fase_3/Evidencias_Individuales/Material_de_Apoyo/Lucas_Baeza_3_2_Guia_Autoevaluacion_Fase3_PARA_VALIDAR.docx) | Material de trabajo anterior |
 
 [Manifiesto SHA-256](Fase_3/SHA256_FASE3_2026-12-01.txt). [Diferencia de formato y duración pendiente de confirmación docente](Fase_3/README.md#presentación-del-2-de-diciembre).

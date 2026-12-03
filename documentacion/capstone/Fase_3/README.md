@@ -2,7 +2,7 @@
 
 [Índice maestro de evidencias](../INDICE_MAESTRO_EVIDENCIAS_CAPSTONE.md)
 
-- [Individuales](Evidencias_Individuales/): cuatro Word académicos pendientes de localizar. Hay un diario de trabajo de Samantha y dos documentos de apoyo de Lucas sujetos a validación personal.
+- [Individuales](Evidencias_Individuales/): cuatro Word académicos preparados, pendientes de validación personal por Samantha y Lucas.
 - [Grupales](Evidencias_Grupales/). [Presentación oficial de defensa — cuatro diapositivas, dos minutos](Evidencias_Grupales/MPAZ_RFID_Capstone_4_Diapositivas_2_Minutos.pptx) · [Versiones anteriores](Evidencias_Grupales/Historial_Borradores).
 
 | Documento | Original conservado | Versión corregida | Estado |
@@ -11,7 +11,6 @@
 | Vista de Desarrollo | [Abrir archivo](../Fase_2/Evidencias_Proyecto/Evidencias_Documentacion/Vistas_4mas1/MPAZ_RFID_Formulario_Vista_Desarrollo_003D_PARA_REVISION.docx) | [Revisión 09-11-2026](../Fase_2/Evidencias_Proyecto/Evidencias_Documentacion/Vistas_4mas1/MPAZ_RFID_Formulario_Vista_Desarrollo_003D_REVISION_2026-11-09.docx) | Para revisión académica |
 | Informe Final Capstone | [Versiones anteriores](../Fase_2/Evidencias_Grupales/Historial_Borradores/README.md) | [Informe Final Capstone — redacción aprobada por el equipo](../Fase_2/Evidencias_Grupales/MPAZ_RFID_Informe_Final_Capstone_003D.docx) | Vigente |
 | Presentación Fase 2 | [Abrir archivo](../Fase_2/Evidencias_Proyecto/Presentacion_Proyecto/MPAZ_Fase2_Presentacion.pptx) | Original sin cambios | Para revisión académica |
-| Diario 3.1 de Samantha | [Abrir archivo](Evidencias_Individuales/MPAZ_RFID_Diario_Reflexion_3_1_Samantha_Tapia_PARA_REVISION.docx) | Original conservado | Pendiente de cotejo con la pauta 3.1 y de validación personal |
 | Presentación Final Capstone | [Versiones anteriores](Evidencias_Grupales/Historial_Borradores) | [Presentación oficial de defensa — cuatro diapositivas, dos minutos](Evidencias_Grupales/MPAZ_RFID_Capstone_4_Diapositivas_2_Minutos.pptx) | Vigente |
 
 [Antecedentes de revisión académica](../REVISION_ACADEMICA_2026-11-09.md).
