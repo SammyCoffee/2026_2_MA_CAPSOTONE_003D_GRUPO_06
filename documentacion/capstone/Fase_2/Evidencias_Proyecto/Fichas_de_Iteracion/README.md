@@ -1,10 +1,12 @@
 # Fichas de Iteración — MPAZ RFID
 
-Sección 003D · Organización 04-11-2026 · Grupo 6 confirmado. La Ficha 01 continúa sin localizarse; no sustituirla por otra.
+Sección 003D · Organización 04-11-2026 · Grupo 6 confirmado.
+
+Ficha 01 original no localizada; reconstrucción documental retrospectiva disponible para consulta.
 
 | Ficha | Archivo | Estado |
 |---|---|---|
-| 01 | No localizada en la búsqueda de archivos de todo el repositorio | Pendiente de ubicar |
+| 01 | [Reconstrucción documental retrospectiva](Material_de_Apoyo/Ficha_Avance_01_MPAZ_RFID_Reconstruccion_Documental.docx) | Material de consulta. Original sin localizar, fecha original desconocida y aprobación docente sin constancia. |
 | 02 | [Ficha_Avance_02_MPAZ_RFID_Completada.docx](<Ficha_Avance_02_MPAZ_RFID_Completada.docx>) | Disponible; revisión docente pendiente |
 | 03 | [Ficha_Avance_03_Proyecto_Capstone_Sistema_Asistencia_MPAZ.pdf](<Ficha_Avance_03_Proyecto_Capstone_Sistema_Asistencia_MPAZ.pdf>) | Disponible; revisión docente pendiente |
 | 04 | [Ficha_Avance_04_MPAZ_RFID_FINAL.docx](<Ficha_Avance_04_MPAZ_RFID_FINAL.docx>) | Disponible; revisión docente pendiente |

@@ -7,7 +7,7 @@ Sistema MPAZ RFID · Duoc UC, sede Maipú · APT122 · Sección 003D · Grupo 6.
 - [Presentación vigente de defensa](Fase_3/Evidencias_Grupales/MPAZ_RFID_Capstone_4_Diapositivas_2_Minutos.pptx)
 - [Fase 1](Fase_1/README.md) · [Fase 2](Fase_2/README.md) · [Fase 3](Fase_3/README.md)
 
-El inventario previo, tomado desde `ef99f86`, registró **204 archivos**. El inventario de la preparación de la defensa registró **219 archivos**. La rama contiene **230 archivos** del árbol Capstone, incluidos entregables, datos de prueba, índices y controles, sin contar este índice. Se mantuvieron las ubicaciones y la separación de entregables individuales. Enlaces relativos dentro de esta rama y referencias por SHA para fuentes técnicas externas al árbol documental.
+El inventario previo, tomado desde `ef99f86`, registró **204 archivos**. El inventario de la preparación de la defensa registró **219 archivos**. La rama contiene **231 archivos** del árbol Capstone, incluidos entregables, datos de prueba, índices y controles, sin contar este índice. Se mantuvieron las ubicaciones y la separación de entregables individuales. Enlaces relativos dentro de esta rama y referencias por SHA para fuentes técnicas externas al árbol documental.
 
 **Estados.** Comprobado indica un resultado acotado al ambiente de prueba o una entrega documental verificada. Histórico conserva la fecha o el contexto de origen. Parcial indica cobertura incompleta. Pendiente indica falta de evidencia suficiente. Un guion indica que el metadato no quedó acreditado. El resultado local no acredita operación escolar.
 
@@ -26,6 +26,7 @@ El inventario previo, tomado desde `ef99f86`, registró **204 archivos**. El inv
 | Hardware | [F03 sanitizada](Fase_2/Evidencias_Proyecto/Evidencias_Sistema_Aplicacion/Practica_2026-11-17/PRACTICA_F03_SANITIZADA_2026-11-17.png) y [montaje ESP32/PN532 sanitizado](Fase_2/Evidencias_Proyecto/Evidencias_Sistema_Aplicacion/HARDWARE_01_ESP32_PN532_Montaje_SANITIZADA.png). HTTP 200 de lectura física histórica. Correlación con una fila SQLite y retención offline del firmware pendientes. |
 | Administración y exportación | Paso 65 en el informe; [Semana 16, E06/E09/E10](Fase_2/Evidencias_Proyecto/Evidencias_Semana16/README.md); [68BE](Fase_2/Evidencias_Proyecto/Evidencias_Sistema_Aplicacion/Resultados_automatizados_68BE.txt). El CSV de E09 contiene una fila ficticia; el de E10 solo cabecera tras reiniciar. |
 | Calendario | [CAL-01 a CAL-05 en E14](Fase_2/Evidencias_Proyecto/Evidencias_Semana16/README.md). Las cinco caracterizaciones mantienen su alcance histórico. El cierre tardío tiene un escenario posterior ensayado en 68BE. Las reglas escolares y la conciliación semanal siguen pendientes. |
+| Ficha 01 | [Reconstrucción documental retrospectiva](Fase_2/Evidencias_Proyecto/Fichas_de_Iteracion/Material_de_Apoyo/Ficha_Avance_01_MPAZ_RFID_Reconstruccion_Documental.docx). Material de consulta. La ficha original continúa sin localizarse y su fecha y aprobación docente no constan. |
 | Entregables individuales | [Fase 1](Fase_1/Evidencias_Individuales/README.md) · [Fase 2](Fase_2/Evidencias_Individuales/README.md) · [Fase 3](Fase_3/Evidencias_Individuales/README.md). Los cuatro Word académicos de Fase 3 están preparados y pendientes de validación personal por sus autores. |
 
 ## Referencias técnicas por versión
