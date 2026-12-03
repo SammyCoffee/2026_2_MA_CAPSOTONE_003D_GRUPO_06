@@ -1,0 +1,29 @@
+{
+  "sha": "dd7f7cc07d75dbea5593f04d1ddba82e15c7955c",
+  "fecha_ensayo": "2026-11-30T16:00:41-03:00",
+  "alcance": "Chromium y Flask en loopback; SQLite temporal y datos ficticios",
+  "clase": "4°B / Demo / 2026-11-25 / 09:05",
+  "antes_de_confirmar": {
+    "estado": "borrador",
+    "http": 200,
+    "pendientes": 0,
+    "registrados": 2,
+    "sesion_id": 1
+  },
+  "despues_de_confirmar": {
+    "estado": "confirmada",
+    "http": 200,
+    "pendientes": 0,
+    "registrados": 2,
+    "sesion_id": 1
+  },
+  "consulta_del_navegador_al_reabrir": {
+    "estado": "confirmada",
+    "http": 200,
+    "pendientes": 0,
+    "registrados": 2,
+    "sesion_id": 1
+  },
+  "recarga_comprobada": true,
+  "solo_lectura_visible": true
+}

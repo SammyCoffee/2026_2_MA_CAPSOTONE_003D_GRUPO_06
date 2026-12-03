@@ -27,7 +27,7 @@ Estos elementos deben trasladarse mediante un medio privado y seguro.
 Abre una terminal y ejecuta:
 
 ```bash
-git clone https://github.com/SammyCoffee/Sistema_asistencia_MPAZ.git
+git clone https://github.com/SammyCoffee/2026_2_MA_CAPSOTONE_003D_GRUPO_06.git
 
 
 
