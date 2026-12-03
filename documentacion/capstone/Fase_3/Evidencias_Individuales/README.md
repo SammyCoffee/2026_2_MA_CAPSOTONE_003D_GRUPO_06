@@ -1,12 +1,23 @@
 # Evidencias individuales Fase 3
 
-Disponibles para revisión académica; no se certifica aprobación docente.
+## Entregables académicos pendientes
+
+Los cuatro Word de entrega siguen sin localizarse en las carpetas accesibles y los respaldos revisados.
+
+| Documento esperado | Validación personal |
+|---|---|
+| `Tapia_Samantha_3.1_APT122_DiarioReflexionFase3.docx` | Samantha debe cotejar sus respuestas con la pauta 3.1 y aprobarlas. |
+| `Tapia_Samantha_3.2_APT122_AutoevaluacionFase3.docx` | Samantha debe marcar personalmente los niveles de la pauta 3.2 según su desempeño. |
+| `Baeza_Lucas_3.1_APT122_DiarioReflexionFase3.docx` | Lucas debe revisar y aprobar sus respuestas. |
+| `Baeza_Lucas_3.2_APT122_AutoevaluacionFase3.docx` | Lucas debe marcar personalmente los niveles de la pauta 3.2 según su desempeño. |
+
+## Diario de trabajo de Samantha
 
 - [Diario 3.1 de Samantha — original conservado](MPAZ_RFID_Diario_Reflexion_3_1_Samantha_Tapia_PARA_REVISION.docx)
 
 [Revisión, verificación y pendientes](../../REVISION_ACADEMICA_2026-11-09.md)
 
-El diario de Samantha conserva la primera persona y queda sujeto a validación personal y revisión con la pauta oficial 3.1.
+El diario de trabajo se redactó antes de disponer de la pauta oficial 3.1. Samantha debe cotejarlo con sus cuatro preguntas y validar el contenido personal antes de la entrega.
 
 ## Borradores de Lucas pendientes de validación personal
 

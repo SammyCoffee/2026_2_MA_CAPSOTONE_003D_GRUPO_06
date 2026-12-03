@@ -9,7 +9,7 @@ Defensa: miércoles 2 de diciembre de 2026 · Duoc UC, sede Maipú
 ## Entrega vigente
 
 1. [Informe Final Capstone](Fase_2/Evidencias_Grupales/MPAZ_RFID_Informe_Final_Capstone_003D.docx) · redacción aprobada por el equipo.
-2. [Presentación Final](Fase_3/Evidencias_Grupales/MPAZ_RFID_Capstone_4_Diapositivas_2_Minutos.pptx) · cuatro diapositivas, dos minutos.
+2. [Presentación Final](Fase_3/Evidencias_Grupales/MPAZ_RFID_Capstone_4_Diapositivas_2_Minutos.pptx) · cuatro diapositivas, preparada para dos minutos.
 3. [Evidencias del Proyecto](INDICE_MAESTRO_EVIDENCIAS_CAPSTONE.md#recorrido-recomendado-para-la-defensa).
 4. [Fichas de Iteración](Fase_2/Evidencias_Proyecto/Fichas_de_Iteracion/README.md) · 02–06 disponibles, 01 sin localizar.
 5. [Evidencias individuales y grupales](#evidencias-individuales-y-grupales).
@@ -36,8 +36,9 @@ Defensa: miércoles 2 de diciembre de 2026 · Duoc UC, sede Maipú
 
 ## Pendientes técnicos y académicos
 
+- **Fase 3.** [Estado de los cuatro Word académicos y validaciones personales](Fase_3/Evidencias_Individuales/README.md#entregables-académicos-pendientes).
 - **Validación personal de Lucas.** Borradores Word [1.1](Fase_1/Evidencias_Individuales/Material_de_Apoyo/Lucas_Baeza_1_1_Autoevaluacion_BORRADOR.docx) y [1.2](Fase_1/Evidencias_Individuales/Material_de_Apoyo/Lucas_Baeza_1_2_Diario_Reflexion_BORRADOR.docx). Propuesta de apoyo [2.2](Fase_2/Evidencias_Individuales/Material_de_Apoyo/Lucas_Baeza_2_2_Autoevaluacion_PROPUESTA.md). En Fase 3 están disponibles el [Diario 3.1 de Lucas · propuesta en Word](Fase_3/Evidencias_Individuales/Material_de_Apoyo/Lucas_Baeza_3_1_Diario_Reflexion_Fase3_BORRADOR_PARA_VALIDAR.docx) y la [Guía 3.2 de Lucas · preparación de la autoevaluación sin calificaciones](Fase_3/Evidencias_Individuales/Material_de_Apoyo/Lucas_Baeza_3_2_Guia_Autoevaluacion_Fase3_PARA_VALIDAR.docx). Lucas debe revisar sus respuestas y completar los campos personales, niveles y firma que apliquen.
-- **Formato de la defensa por confirmar.** La presentación vigente tiene cuatro diapositivas y dura dos minutos. Las pautas 3.3 y 3.4 contemplan hasta 20 minutos incluyendo preguntas. La sumativa 3.4 pondera el 30 % de la nota final de la asignatura y exige exponer oralmente en inglés la problemática, la solución, el caso de uso y la arquitectura, repartidos equitativamente entre los integrantes. Falta confirmar con el profesor el tiempo, el formato y los requisitos de inglés aplicables a la defensa del 2 de diciembre.
+- **Formato de la defensa por confirmar.** La presentación vigente contiene cuatro diapositivas y está preparada para una exposición de dos minutos. La pauta 3.3 fija un máximo de 20 minutos, incluidas las preguntas. La pauta 3.4 exige exponer oralmente en inglés la problemática, la solución, el caso de uso y la arquitectura, repartidos equitativamente entre los integrantes. La defensa es grupal y la comisión califica individualmente. Esta instancia pondera el 30 % de la nota final de la asignatura. El cumplimiento del requisito oral en inglés sigue sin acreditarse. Queda pendiente confirmar con el docente el formato y el tiempo aplicables a la defensa.
 - **Revisión académica.** Ficha 01 sin localizar. Las fichas disponibles, la guía 2.4 y los formularios rotulados para revisión conservan su estado en los índices por fase. La aprobación del equipo corresponde a los archivos indicados como vigentes.
 - **Validación técnica.** Quedan pendientes la correlación física RFID hasta SQLite, la retención offline del firmware, las reglas institucionales de calendario y el piloto escolar.
 - **Privacidad.** Los originales históricos expuestos siguen identificados en el [control de privacidad y copias protegidas](RECOMENDACION_HISTORICOS_PRIVACIDAD_2026-11-17.md). Para la defensa se enlazan las imágenes protegidas.
