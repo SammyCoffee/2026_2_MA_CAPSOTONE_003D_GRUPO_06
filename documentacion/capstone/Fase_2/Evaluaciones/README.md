@@ -1,6 +1,6 @@
-# Evaluaciones de la Fase 2 — Grupo 06
+# Evaluaciones — Fase 2
 
-La entrega al profesor se realiza por vía privada. No consta autorización de ambos integrantes para publicar sus calificaciones.
+**Grupo 06**
 
 ## Avance
 
@@ -10,4 +10,6 @@ La entrega al profesor se realiza por vía privada. No consta autorización de a
 
 `Evaluacion_Final_Fase2_Grupo06.xlsx`
 
-[Volver a la portada](../../ENTREGA_DEFENSA_003D_GRUPO_06_2026-12-02.md)
+Archivos destinados a entrega privada al docente.
+
+[Volver a Fase 2](../README.md)

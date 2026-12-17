@@ -1,16 +1,14 @@
 # Fase 1 — Definición
 
-[Evaluaciones de entrega privada](Evaluaciones/)
+- [Evidencias individuales](Evidencias_Individuales/)
+- [Evidencias grupales](Evidencias_Grupales/)
+- [Evaluación Fase 1 — entrega privada](Evaluaciones/)
 
-[Documentos individuales](Evidencias_Individuales/README.md) · [Documentos grupales](Evidencias_Grupales/README.md)
+## Documentos
 
-El equipo comunicó el 17 de diciembre de 2026 su conformidad con las reflexiones de Samantha Tapia y Lucas Baeza y con los requisitos de entrega. Este registro no acredita firmas individuales ni aprobación docente.
+- [Presentación del proyecto](Evidencias_Grupales/Presentaci%C3%B3n%20Proyecto.pptx)
+- [Guía 1.5 — Definición del proyecto](Evidencias_Grupales/1.5_GuiaEstudiante_Fase%201_Definicion%20Proyecto%20APT%20%28Espa%C3%B1ol%29.docx)
+- [Diario 1.2 de Samantha](Evidencias_Individuales/Tapia_Samantha_1.2_APT122_DiarioReflexionFase1.docx)
+- [Diario 1.2 de Lucas](Evidencias_Individuales/Baeza_Lucas_1.2_APT122_DiarioReflexionFase1.docx)
 
-| Estudiante | 1.1 Competencias | 1.2 Diario | 1.3 Autoevaluación |
-|---|---|---|---|
-| Samantha Tapia | Disponible | Disponible | Sin ejemplar identificado |
-| Lucas Baeza | Faltan niveles personales | Respuestas parciales | Sin ejemplar identificado |
-
-La presentación inicial y la guía 1.5 en español están en la carpeta grupal. La guía incluye los ocho apartados, la planificación y una Carta Gantt de 18 semanas. El resultado de Fase 1 consta en planilla privada. No se localizó el formulario 1.4 evaluado por el docente.
-
-[Revisión histórica de la fase](REVISION_Y_PLAN_ENTREGA.md) · [Portada](../ENTREGA_DEFENSA_003D_GRUPO_06_2026-12-02.md)
+[Documentación complementaria de Fase 1](REVISION_Y_PLAN_ENTREGA.md)

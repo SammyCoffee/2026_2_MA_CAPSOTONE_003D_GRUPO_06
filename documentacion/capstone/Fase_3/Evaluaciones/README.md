@@ -1,7 +1,9 @@
-# Evaluaciones de la Fase 3 — Grupo 06
+# Evaluación — Fase 3
 
-La entrega al profesor se realiza por vía privada. No consta autorización de ambos integrantes para publicar sus calificaciones.
+**Grupo 06**
 
-`Evaluacion_Fase3_Grupo06.xlsx`
+Evaluación en Excel: `Evaluacion_Fase3_Grupo06.xlsx`
 
-[Volver a la portada](../../ENTREGA_DEFENSA_003D_GRUPO_06_2026-12-02.md)
+Archivo destinado a entrega privada al docente.
+
+[Volver a Fase 3](../README.md)

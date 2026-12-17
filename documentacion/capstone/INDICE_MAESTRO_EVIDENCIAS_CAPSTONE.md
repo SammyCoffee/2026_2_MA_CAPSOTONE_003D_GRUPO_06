@@ -8,10 +8,6 @@ Sistema MPAZ RFID · Duoc UC, sede Maipú · APT122 · Sección 003D · Grupo 6.
 - [Diario 1.2 de Lucas · respuestas parciales](Fase_1/Evidencias_Individuales/Baeza_Lucas_1.2_APT122_DiarioReflexionFase1.docx)
 - [Fase 1](Fase_1/README.md) · [Fase 2](Fase_2/README.md) · [Fase 3](Fase_3/README.md)
 
-El inventario previo, tomado desde `ef99f86`, registró **204 archivos**. El inventario de la preparación de la defensa registró **219 archivos**. Las cifras corresponden al inventario histórico. Enlaces relativos dentro de esta rama y referencias por SHA para fuentes técnicas externas al árbol documental.
-
-**Estados.** Comprobado indica un resultado acotado al ambiente de prueba o una entrega documental verificada. Histórico conserva la fecha o el contexto de origen. Parcial indica cobertura incompleta. Pendiente indica falta de evidencia suficiente. Un guion indica que el metadato no quedó acreditado. El resultado local no acredita operación escolar.
-
 Evaluaciones de entrega privada · [Fase 1](Fase_1/Evaluaciones/) · [Avance](Fase_2/Evaluaciones/README.md#avance) · [Final de Fase 2](Fase_2/Evaluaciones/README.md#final) · [Fase 3](Fase_3/Evaluaciones/)
 
 [Abrir portada académica del Grupo 06](ENTREGA_DEFENSA_003D_GRUPO_06_2026-12-02.md).
