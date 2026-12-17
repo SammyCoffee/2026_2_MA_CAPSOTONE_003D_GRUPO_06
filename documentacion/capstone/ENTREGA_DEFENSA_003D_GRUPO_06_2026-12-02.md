@@ -14,6 +14,8 @@ Sección 003D — Grupo 06
 - [Informe final del proyecto](Fase_2/Evidencias_Grupales/MPAZ_RFID_Informe_Final_Capstone_003D.docx)
 - [Presentación final del proyecto](Fase_3/Evidencias_Grupales/Presentaci%C3%B3n%20Final%20del%20proyecto%20%28Espa%C3%B1ol%29.pptx)
 
+**[Descargar las cuatro evaluaciones completas — Acceso docente](https://raw.githubusercontent.com/SammyCoffee/2026_2_MA_CAPSOTONE_003D_GRUPO_06/refs/heads/capstone/organizacion-evidencias/documentacion/capstone/Evaluaciones_Grupo06_Acceso_Docente.zip)**
+
 ## Fase 1 — Definición
 
 - [Evidencias individuales](Fase_1/Evidencias_Individuales/)
