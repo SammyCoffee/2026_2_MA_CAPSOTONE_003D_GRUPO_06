@@ -1,5 +1,7 @@
 # Fase 3 — documentación para revisión
 
+[Evaluaciones de entrega privada](Evaluaciones/)
+
 [Índice maestro de evidencias](../INDICE_MAESTRO_EVIDENCIAS_CAPSTONE.md)
 
 - [Individuales](Evidencias_Individuales/): Diarios 3.1 con conformidad del equipo (17-12-2026). Las autoevaluaciones 3.2 documentan preparación y requieren valoración personal del desempeño.

@@ -1,5 +1,7 @@
 # Fase 1 — Definición
 
+[Evaluaciones de entrega privada](Evaluaciones/)
+
 [Documentos individuales](Evidencias_Individuales/README.md) · [Documentos grupales](Evidencias_Grupales/README.md)
 
 El equipo comunicó el 17 de diciembre de 2026 su conformidad con las reflexiones de Samantha Tapia y Lucas Baeza y con los requisitos de entrega. Este registro no acredita firmas individuales ni aprobación docente.

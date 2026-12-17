@@ -12,6 +12,8 @@ El inventario previo, tomado desde `ef99f86`, registró **204 archivos**. El inv
 
 **Estados.** Comprobado indica un resultado acotado al ambiente de prueba o una entrega documental verificada. Histórico conserva la fecha o el contexto de origen. Parcial indica cobertura incompleta. Pendiente indica falta de evidencia suficiente. Un guion indica que el metadato no quedó acreditado. El resultado local no acredita operación escolar.
 
+Evaluaciones de entrega privada · [Fase 1](Fase_1/Evaluaciones/) · [Avance](Fase_2/Evaluaciones/README.md#avance) · [Final de Fase 2](Fase_2/Evaluaciones/README.md#final) · [Fase 3](Fase_3/Evaluaciones/)
+
 [Abrir portada académica del Grupo 06](ENTREGA_DEFENSA_003D_GRUPO_06_2026-12-02.md).
 
 ## Recorrido recomendado para la defensa
