@@ -10,7 +10,7 @@
 - [Evidencias grupales](Fase_1/Evidencias_Grupales/)
   - [Presentación del proyecto](Fase_1/Evidencias_Grupales/Presentaci%C3%B3n%20Proyecto.pptx)
   - [Guía 1.5 — Definición del proyecto (español)](Fase_1/Evidencias_Grupales/1.5_GuiaEstudiante_Fase%201_Definicion%20Proyecto%20APT%20%28Espa%C3%B1ol%29.docx)
-- [Evaluaciones privadas](Fase_1/Evaluaciones/)
+- [Rúbricas de consulta](Fase_1/Evaluaciones/)
 
 ## [Fase 2 — Desarrollo](Fase_2/README.md)
 
@@ -25,7 +25,7 @@
   - [Evidencias de documentación](Fase_2/Evidencias_Proyecto/Evidencias_Documentacion/)
   - [Evidencias del sistema y aplicación](Fase_2/Evidencias_Proyecto/Evidencias_Sistema_Aplicacion/)
   - [Base de datos](Fase_2/Evidencias_Proyecto/Base_de_Datos/)
-- [Evaluaciones privadas](Fase_2/Evaluaciones/)
+- [Rúbricas de consulta](Fase_2/Evaluaciones/)
 
 ## [Fase 3 — Presentación final](Fase_3/README.md)
 
@@ -34,7 +34,7 @@
   - Lucas Baeza · [3.1](Fase_3/Evidencias_Individuales/Baeza_Lucas_3.1_APT122_DiarioReflexionFase3.docx) · [3.2](Fase_3/Evidencias_Individuales/Baeza_Lucas_3.2_APT122_AutoevaluacionFase3.docx)
 - [Evidencias grupales](Fase_3/Evidencias_Grupales/)
   - [Presentación final del proyecto (español)](Fase_3/Evidencias_Grupales/Presentaci%C3%B3n%20Final%20del%20proyecto%20%28Espa%C3%B1ol%29.pptx)
-- [Evaluaciones privadas](Fase_3/Evaluaciones/)
+- [Rúbricas de consulta](Fase_3/Evaluaciones/)
 
 ## Documentación complementaria
 

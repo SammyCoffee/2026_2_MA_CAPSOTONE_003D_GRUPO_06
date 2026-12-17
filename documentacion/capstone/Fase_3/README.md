@@ -2,7 +2,7 @@
 
 - [Evidencias individuales](Evidencias_Individuales/)
 - [Evidencias grupales](Evidencias_Grupales/)
-- [Evaluación — entrega privada](Evaluaciones/)
+- [Evaluación — consulta sin notas](Evaluaciones/)
 
 ## Presentación
 

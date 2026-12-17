@@ -3,7 +3,7 @@
 - [Evidencias individuales](Evidencias_Individuales/)
 - [Evidencias grupales](Evidencias_Grupales/)
 - [Evidencias del proyecto](Evidencias_Proyecto/)
-- [Evaluaciones — entrega privada](Evaluaciones/)
+- [Evaluaciones — consulta sin notas](Evaluaciones/)
 
 ## Documentos principales
 

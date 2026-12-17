@@ -2,7 +2,7 @@
 
 - [Evidencias individuales](Evidencias_Individuales/)
 - [Evidencias grupales](Evidencias_Grupales/)
-- [Evaluación Fase 1 — entrega privada](Evaluaciones/)
+- [Evaluación Fase 1 — consulta sin notas](Evaluaciones/)
 
 ## Documentos
 
