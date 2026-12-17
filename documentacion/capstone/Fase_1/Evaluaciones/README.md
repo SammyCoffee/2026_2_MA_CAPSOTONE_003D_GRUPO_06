@@ -1,9 +1,5 @@
-# Evaluación — Fase 1
+# Evaluaciones privadas — Fase 1 · Grupo 06
 
-**Grupo 06**
-
-Evaluación en Excel: `Evaluacion_Fase1_Grupo06.xlsx`
-
-Archivo destinado a entrega privada al docente.
+- [Evaluacion_Fase1_Grupo06.xlsx](https://github.com/SammyCoffee/MPAZ-RFID-Grupo06-Evaluaciones/blob/entrega/documentacion/capstone/Fase_1/Evaluaciones/Evaluacion_Fase1_Grupo06.xlsx)
 
 [Volver a Fase 1](../README.md)

@@ -18,14 +18,14 @@ Sección 003D — Grupo 06
 
 - [Evidencias individuales](Fase_1/Evidencias_Individuales/)
 - [Evidencias grupales](Fase_1/Evidencias_Grupales/)
-- [Evaluación Excel Fase 1](Fase_1/Evaluaciones/) · Privada
+- [Evaluación Excel Fase 1 · acceso privado](https://github.com/SammyCoffee/MPAZ-RFID-Grupo06-Evaluaciones/blob/entrega/documentacion/capstone/Fase_1/Evaluaciones/Evaluacion_Fase1_Grupo06.xlsx)
 
 ## Fase 2 — Desarrollo
 
 - [Evidencias individuales](Fase_2/Evidencias_Individuales/)
 - [Evidencias grupales](Fase_2/Evidencias_Grupales/)
-- [Evaluación Excel Avance Fase 2](Fase_2/Evaluaciones/README.md#avance) · Privada
-- [Evaluación Excel Final Fase 2](Fase_2/Evaluaciones/README.md#final) · Privada
+- [Evaluación Excel Avance Fase 2 · acceso privado](https://github.com/SammyCoffee/MPAZ-RFID-Grupo06-Evaluaciones/blob/entrega/documentacion/capstone/Fase_2/Evaluaciones/Evaluacion_Avance_Fase2_Grupo06.xlsx)
+- [Evaluación Excel Final Fase 2 · acceso privado](https://github.com/SammyCoffee/MPAZ-RFID-Grupo06-Evaluaciones/blob/entrega/documentacion/capstone/Fase_2/Evaluaciones/Evaluacion_Final_Fase2_Grupo06.xlsx)
 - [Fichas de iteración](Fase_2/Evidencias_Proyecto/Fichas_de_Iteracion/)
 - [Evidencias de documentación](Fase_2/Evidencias_Proyecto/Evidencias_Documentacion/)
 - [Evidencias del sistema y aplicación](Fase_2/Evidencias_Proyecto/Evidencias_Sistema_Aplicacion/)
@@ -35,4 +35,4 @@ Sección 003D — Grupo 06
 
 - [Evidencias individuales](Fase_3/Evidencias_Individuales/)
 - [Presentación final en español](Fase_3/Evidencias_Grupales/Presentaci%C3%B3n%20Final%20del%20proyecto%20%28Espa%C3%B1ol%29.pptx)
-- [Evaluación Excel Fase 3](Fase_3/Evaluaciones/) · Privada
+- [Evaluación Excel Fase 3 · acceso privado](https://github.com/SammyCoffee/MPAZ-RFID-Grupo06-Evaluaciones/blob/entrega/documentacion/capstone/Fase_3/Evaluaciones/Evaluacion_Fase3_Grupo06.xlsx)
