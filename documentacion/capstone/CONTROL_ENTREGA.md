@@ -1,5 +1,7 @@
 # Control de Entrega Documental — Capstone MPAZ RFID (17-11-2026)
 
+> Control histórico. Para el estado al 17 de diciembre de 2026, consultar la [portada de entrega](ENTREGA_DEFENSA_003D_GRUPO_06_2026-12-02.md).
+
 **Ubicación preparada:** `documentacion/capstone/` (rutas relativas al repositorio)
 **Rama técnica de referencia:** `audit/seguridad-continuidad-20261116` (`4268d50`) — *sin modificaciones*
 **Rama documental de referencia:** `capstone/organizacion-evidencias` (`fc1aeea`) — *sin modificaciones*

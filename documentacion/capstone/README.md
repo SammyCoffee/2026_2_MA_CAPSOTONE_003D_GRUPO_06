@@ -1,11 +1,11 @@
 # Evidencias académicas — Capstone APT122
 
-[Índice maestro de evidencias](INDICE_MAESTRO_EVIDENCIAS_CAPSTONE.md)
+[Portada de entrega · 17-12-2026](ENTREGA_DEFENSA_003D_GRUPO_06_2026-12-02.md) · [Índice maestro de evidencias](INDICE_MAESTRO_EVIDENCIAS_CAPSTONE.md)
 
 ## Documentos principales de Fase 2
 
 1. [Informe Final Capstone — redacción aprobada por el equipo](Fase_2/Evidencias_Grupales/MPAZ_RFID_Informe_Final_Capstone_003D.docx) · [Versiones anteriores](Fase_2/Evidencias_Grupales/Historial_Borradores/README.md). [Índice de evidencias de Semana 16](Fase_2/Evidencias_Proyecto/Evidencias_Semana16/README.md).
-2. [Guía de desarrollo 2.4 con anexos verificables](Fase_2/Evidencias_Grupales/2.4_GuiaEstudiante_Fase_2_DesarrolloProyecto_APT_MPAZ_RFID_ANEXOS_VERIFICABLES_REVISION.docx) · **Para revisión académica**.
+2. [Guía de desarrollo 2.4 con anexos verificables](Fase_2/Evidencias_Grupales/2.4_GuiaEstudiante_Fase%202_DesarrolloProyecto%20APT%20%28Espa%C3%B1ol%29.docx) · **Para revisión académica**.
 
 [Historial de borradores](Fase_2/Evidencias_Grupales/Historial_Borradores/README.md) · [Material de apoyo](Fase_2/Evidencias_Grupales/Material_de_Apoyo/README.md) · [Mapa de rutas y verificación](MANIFIESTO_REORGANIZACION_FASE_2.md).
 
@@ -53,13 +53,13 @@ Disponibles los borradores Word 2.1 y 2.4, dos materiales de apoyo 2.2 y los dia
 | Vista Lógica | [Abrir archivo](Fase_2/Evidencias_Proyecto/Evidencias_Documentacion/Vistas_4mas1/MPAZ_RFID_Formulario_Vista_Logica_003D_PARA_REVISION.docx) | [Revisión 09-11-2026](Fase_2/Evidencias_Proyecto/Evidencias_Documentacion/Vistas_4mas1/MPAZ_RFID_Formulario_Vista_Logica_003D_REVISION_2026-11-09.docx) | Para revisión académica |
 | Vista de Desarrollo | [Abrir archivo](Fase_2/Evidencias_Proyecto/Evidencias_Documentacion/Vistas_4mas1/MPAZ_RFID_Formulario_Vista_Desarrollo_003D_PARA_REVISION.docx) | [Revisión 09-11-2026](Fase_2/Evidencias_Proyecto/Evidencias_Documentacion/Vistas_4mas1/MPAZ_RFID_Formulario_Vista_Desarrollo_003D_REVISION_2026-11-09.docx) | Para revisión académica |
 | Informe Final Capstone | [Versiones anteriores](Fase_2/Evidencias_Grupales/Historial_Borradores/README.md) | [Informe Final Capstone — redacción aprobada por el equipo](Fase_2/Evidencias_Grupales/MPAZ_RFID_Informe_Final_Capstone_003D.docx) | Vigente |
-| Presentación Fase 2 | [Abrir archivo](Fase_2/Evidencias_Proyecto/Presentacion_Proyecto/MPAZ_Fase2_Presentacion.pptx) | Original sin cambios | Para revisión académica |
-| Word individuales de Fase 3 | [Material de trabajo anterior](Fase_3/Evidencias_Individuales/README.md#material-de-trabajo-anterior) | [Cuatro Word académicos preparados](Fase_3/Evidencias_Individuales/README.md#word-académicos-preparados) | Pendiente de validación personal |
-| Presentación Final Capstone | [Versiones anteriores](Fase_3/Evidencias_Grupales/Historial_Borradores) | [Presentación oficial de defensa — cuatro diapositivas, dos minutos](Fase_3/Evidencias_Grupales/MPAZ_RFID_Capstone_4_Diapositivas_2_Minutos.pptx) | Vigente |
+| Presentación Fase 2 | [Abrir archivo](Fase_2/Evidencias_Proyecto/Presentacion_Proyecto/Presentaci%C3%B3n%20Proyecto.pptx) | Original sin cambios | Para revisión académica |
+| Word individuales de Fase 3 | [Material de trabajo anterior](Fase_3/Evidencias_Individuales/README.md#material-de-trabajo-anterior) | [Cuatro Word académicos preparados](Fase_3/Evidencias_Individuales/README.md#word-académicos-preparados) | Diarios 3.1 con conformidad del equipo (17-12-2026). Las autoevaluaciones 3.2 documentan preparación y requieren valoración personal del desempeño. |
+| Presentación Final Capstone | [Versiones anteriores](Fase_3/Evidencias_Grupales/Historial_Borradores) | [Presentación oficial de defensa — cuatro diapositivas, dos minutos](Fase_3/Evidencias_Grupales/Presentaci%C3%B3n%20Final%20del%20proyecto%20%28Espa%C3%B1ol%29.pptx) | Vigente |
 
 [Revisión académica, correcciones y pendientes](REVISION_ACADEMICA_2026-11-09.md) — Disponible para revisión; no implica aprobación docente.
 
-## Entrega consolidada vigente para revisión 17-11-2026
+## Antecedentes de la entrega consolidada del 17-11-2026
 
 Versiones recibidas el 17-11-2026 para revisión académica. Se conservan todos los originales y borradores anteriores. «OFICIAL» identifica la plantilla del Informe 2.6; sus campos pendientes y la aprobación docente siguen abiertos.
 
@@ -69,7 +69,7 @@ Los apartados fechados 09-11-2026 y anteriores registran antecedentes histórico
 
 La evidencia 61 métodos Python + tres scripts JavaScript corresponde a `audit/seguridad-continuidad-20261116`, commit `4268d50`, en entornos aislados; incluye cinco caracterizaciones de defectos abiertos. No acredita fusión en `main`, despliegue escolar, prueba física integral ESP32/PN532 ni QA visual del sistema.
 
-Pendientes: competencias y áreas de desempeño oficiales, grupo, reflexiones individuales, calendario de 18 semanas, autorías históricas y revisión docente. La portada y las referencias del informe extenso fueron corregidas; se mantienen los marcadores académicos pendientes. Ver validación final en el índice.
+Pendientes al 17-11-2026: competencias y áreas de desempeño oficiales, grupo, reflexiones individuales, calendario de 18 semanas, autorías históricas y revisión docente. La portada y las referencias del informe extenso fueron corregidas; se mantienen los marcadores académicos pendientes. Ver validación final en el índice.
 
 ## Acceso rápido para la defensa del 2 de diciembre
 

@@ -2,7 +2,7 @@
 
 Base anterior a los movimientos: `8b08317b263f4415ccb7e4df0195b592f7a1af9d`, rama `capstone/organizacion-evidencias`. Los hashes SHA-256 se registraron antes del traslado y se verificaron en la nueva ruta.
 
-El Informe Final 2.6 del 18-11-2026 y la [Guía de desarrollo 2.4 con anexos](Fase_2/Evidencias_Grupales/2.4_GuiaEstudiante_Fase_2_DesarrolloProyecto_APT_MPAZ_RFID_ANEXOS_VERIFICABLES_REVISION.docx) permanecen en Evidencias Grupales para revisión académica.
+El Informe Final 2.6 del 18-11-2026 y la [Guía de desarrollo 2.4 con anexos](Fase_2/Evidencias_Grupales/2.4_GuiaEstudiante_Fase%202_DesarrolloProyecto%20APT%20%28Espa%C3%B1ol%29.docx) permanecen en Evidencias Grupales para revisión académica.
 
 ## Informe Final 2.6 vigente
 

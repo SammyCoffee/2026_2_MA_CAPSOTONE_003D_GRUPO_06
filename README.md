@@ -3,9 +3,11 @@
 Proyecto Capstone APT122 de Ingeniería en Informática, Duoc UC. Plataforma para registro de asistencia escolar mediante lectura de tarjetas RFID/NFC, API Flask y panel web.
 
 ## Documentación Capstone
+- [Portada de entrega · Grupo 06](documentacion/capstone/ENTREGA_DEFENSA_003D_GRUPO_06_2026-12-02.md)
 - [Evidencias de Capstone (índice)](documentacion/capstone/README.md)
 - [Fase 1](documentacion/capstone/Fase_1/README.md)
 - [Fase 2](documentacion/capstone/Fase_2/README.md)
+- [Fase 3](documentacion/capstone/Fase_3/README.md)
 
 ## Código y documentación técnica
 - [API Flask](api.py)

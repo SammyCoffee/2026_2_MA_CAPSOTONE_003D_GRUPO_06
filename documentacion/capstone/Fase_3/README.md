@@ -2,16 +2,16 @@
 
 [Índice maestro de evidencias](../INDICE_MAESTRO_EVIDENCIAS_CAPSTONE.md)
 
-- [Individuales](Evidencias_Individuales/): cuatro Word académicos preparados, pendientes de validación personal por Samantha y Lucas.
-- [Grupales](Evidencias_Grupales/). [Presentación oficial de defensa — cuatro diapositivas, dos minutos](Evidencias_Grupales/MPAZ_RFID_Capstone_4_Diapositivas_2_Minutos.pptx) · [Versiones anteriores](Evidencias_Grupales/Historial_Borradores).
+- [Individuales](Evidencias_Individuales/): Diarios 3.1 con conformidad del equipo (17-12-2026). Las autoevaluaciones 3.2 documentan preparación y requieren valoración personal del desempeño.
+- [Grupales](Evidencias_Grupales/). [Presentación oficial de defensa — cuatro diapositivas, dos minutos](Evidencias_Grupales/Presentaci%C3%B3n%20Final%20del%20proyecto%20%28Espa%C3%B1ol%29.pptx) · [Versiones anteriores](Evidencias_Grupales/Historial_Borradores).
 
 | Documento | Original conservado | Versión corregida | Estado |
 |---|---|---|---|
 | Vista Lógica | [Abrir archivo](../Fase_2/Evidencias_Proyecto/Evidencias_Documentacion/Vistas_4mas1/MPAZ_RFID_Formulario_Vista_Logica_003D_PARA_REVISION.docx) | [Revisión 09-11-2026](../Fase_2/Evidencias_Proyecto/Evidencias_Documentacion/Vistas_4mas1/MPAZ_RFID_Formulario_Vista_Logica_003D_REVISION_2026-11-09.docx) | Para revisión académica |
 | Vista de Desarrollo | [Abrir archivo](../Fase_2/Evidencias_Proyecto/Evidencias_Documentacion/Vistas_4mas1/MPAZ_RFID_Formulario_Vista_Desarrollo_003D_PARA_REVISION.docx) | [Revisión 09-11-2026](../Fase_2/Evidencias_Proyecto/Evidencias_Documentacion/Vistas_4mas1/MPAZ_RFID_Formulario_Vista_Desarrollo_003D_REVISION_2026-11-09.docx) | Para revisión académica |
 | Informe Final Capstone | [Versiones anteriores](../Fase_2/Evidencias_Grupales/Historial_Borradores/README.md) | [Informe Final Capstone — redacción aprobada por el equipo](../Fase_2/Evidencias_Grupales/MPAZ_RFID_Informe_Final_Capstone_003D.docx) | Vigente |
-| Presentación Fase 2 | [Abrir archivo](../Fase_2/Evidencias_Proyecto/Presentacion_Proyecto/MPAZ_Fase2_Presentacion.pptx) | Original sin cambios | Para revisión académica |
-| Presentación Final Capstone | [Versiones anteriores](Evidencias_Grupales/Historial_Borradores) | [Presentación oficial de defensa — cuatro diapositivas, dos minutos](Evidencias_Grupales/MPAZ_RFID_Capstone_4_Diapositivas_2_Minutos.pptx) | Vigente |
+| Presentación Fase 2 | [Abrir archivo](../Fase_2/Evidencias_Proyecto/Presentacion_Proyecto/Presentaci%C3%B3n%20Proyecto.pptx) | Original sin cambios | Para revisión académica |
+| Presentación Final Capstone | [Versiones anteriores](Evidencias_Grupales/Historial_Borradores) | [Presentación oficial de defensa — cuatro diapositivas, dos minutos](Evidencias_Grupales/Presentaci%C3%B3n%20Final%20del%20proyecto%20%28Espa%C3%B1ol%29.pptx) | Vigente |
 
 [Antecedentes de revisión académica](../REVISION_ACADEMICA_2026-11-09.md).
 
@@ -34,6 +34,6 @@ Material de consulta para Fase 3.
 
 ## Presentación del 2 de diciembre
 
-[Presentación oficial de 4 diapositivas](Evidencias_Grupales/MPAZ_RFID_Capstone_4_Diapositivas_2_Minutos.pptx) y [portada de defensa](../ENTREGA_DEFENSA_003D_GRUPO_06_2026-12-02.md).
+[Presentación oficial de 4 diapositivas](Evidencias_Grupales/Presentaci%C3%B3n%20Final%20del%20proyecto%20%28Espa%C3%B1ol%29.pptx) y [portada de defensa](../ENTREGA_DEFENSA_003D_GRUPO_06_2026-12-02.md).
 
-La presentación vigente contiene cuatro diapositivas y está preparada para una exposición de dos minutos. La pauta 3.3 fija un máximo de 20 minutos, incluidas las preguntas. La pauta 3.4 exige exponer oralmente en inglés la problemática, la solución, el caso de uso y la arquitectura, repartidos equitativamente entre los integrantes. La defensa es grupal y la comisión califica individualmente. Esta instancia pondera el 30 % de la nota final de la asignatura. El cumplimiento del requisito oral en inglés sigue sin acreditarse. Queda pendiente confirmar con el docente el formato y el tiempo aplicables a la defensa.
+La presentación vigente contiene cuatro diapositivas y está preparada para una exposición de dos minutos. La pauta 3.3 fija un máximo de 20 minutos, incluidas las preguntas. La pauta 3.4 exige exponer oralmente en inglés la problemática, la solución, el caso de uso y la arquitectura, repartidos equitativamente entre los integrantes. La defensa es grupal y la comisión califica individualmente. Esta instancia pondera el 30 % de la nota final de la asignatura. El cumplimiento del requisito oral en inglés sigue sin acreditarse. La PPT independiente en inglés es optativa. La planilla de presentación registra resultados, pero no permite reconstruir la intervención oral de cada integrante.

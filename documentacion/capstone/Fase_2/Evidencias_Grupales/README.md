@@ -5,7 +5,7 @@
 ## Documentos principales de Fase 2
 
 1. [Informe Final Capstone — redacción aprobada por el equipo](MPAZ_RFID_Informe_Final_Capstone_003D.docx) · [Versiones anteriores](Historial_Borradores/README.md). [Índice de evidencias de Semana 16](../Evidencias_Proyecto/Evidencias_Semana16/README.md).
-2. [Guía de desarrollo 2.4 con anexos verificables](2.4_GuiaEstudiante_Fase_2_DesarrolloProyecto_APT_MPAZ_RFID_ANEXOS_VERIFICABLES_REVISION.docx) · **Para revisión académica**.
+2. [Guía de desarrollo 2.4 con anexos verificables](2.4_GuiaEstudiante_Fase%202_DesarrolloProyecto%20APT%20%28Espa%C3%B1ol%29.docx) · **Para revisión académica**.
 
 El [formulario 2.6 de seis apartados](Historial_Borradores/MPAZ_RFID_Informe_2_6_CORREGIDO_FINAL_2026-11-24.docx) se conserva en el historial. El anexo A del informe extenso indica dónde se desarrolla cada requisito.
 
@@ -32,7 +32,7 @@ Las fichas de avance 02, 03 y 04 ya disponibles son **evidencias de documentaci�
 
 ## Documento adicional recibido: pauta 2.3
 
-- `2.3_APT122_FormativaAvance Fase2.docx` — **heteroevaluación** del docente, semana 7, ponderación 0 %. Está disponible como plantilla en esta conversación pero **todavía no subida a GitHub**. La rúbrica queda pendiente de valoración docente y no se llenará con puntajes supuestos.
+- La formativa 2.3 corresponde al docente. La planilla privada de avance registra resultados. No se localizó un Word 2.3 evaluado.
 
 ## Guía 2.4 recibida
 
@@ -46,7 +46,7 @@ El Word 2.4 se conserva con `BORRADOR` en su nombre. Su disponibilidad no implic
 
 ## Nueva versión para revisión docente
 
-- [Word 2.4 con anexos A1–A3 y B1–B3](2.4_GuiaEstudiante_Fase_2_DesarrolloProyecto_APT_MPAZ_RFID_ANEXOS_VERIFICABLES_REVISION.docx): disponible, **pendiente de revisión docente**, validación de tareas/responsables y cierre.
+- [Word 2.4 con anexos A1–A3 y B1–B3](2.4_GuiaEstudiante_Fase%202_DesarrolloProyecto%20APT%20%28Espa%C3%B1ol%29.docx): disponible, **pendiente de revisión docente**, validación de tareas/responsables y cierre.
 - [Borrador anterior conservado](Historial_Borradores/2.4_GuiaEstudiante_Fase_2_DesarrolloProyecto_APT_MPAZ_RFID_BORRADOR.docx): historial y material de apoyo; no reemplazado ni aprobado.
 - [Seis imágenes originales y límites de las pruebas](../Evidencias_Proyecto/README_EVIDENCIAS_2.4.md).
 
@@ -60,8 +60,8 @@ Se documentan tablas y consulta SQLite, comunicación ESP32–API y rechazo de e
 | Vista Lógica | [Abrir archivo](../Evidencias_Proyecto/Evidencias_Documentacion/Vistas_4mas1/MPAZ_RFID_Formulario_Vista_Logica_003D_PARA_REVISION.docx) | [Revisión 09-11-2026](../Evidencias_Proyecto/Evidencias_Documentacion/Vistas_4mas1/MPAZ_RFID_Formulario_Vista_Logica_003D_REVISION_2026-11-09.docx) | Para revisión académica |
 | Vista de Desarrollo | [Abrir archivo](../Evidencias_Proyecto/Evidencias_Documentacion/Vistas_4mas1/MPAZ_RFID_Formulario_Vista_Desarrollo_003D_PARA_REVISION.docx) | [Revisión 09-11-2026](../Evidencias_Proyecto/Evidencias_Documentacion/Vistas_4mas1/MPAZ_RFID_Formulario_Vista_Desarrollo_003D_REVISION_2026-11-09.docx) | Para revisión académica |
 | Informe Final Capstone | [Versiones anteriores](Historial_Borradores/README.md) | [Informe Final Capstone — redacción aprobada por el equipo](MPAZ_RFID_Informe_Final_Capstone_003D.docx) | Vigente |
-| Presentación Fase 2 | [Abrir archivo](../Evidencias_Proyecto/Presentacion_Proyecto/MPAZ_Fase2_Presentacion.pptx) | Original sin cambios | Para revisión académica |
-| Diario 3.1 de Samantha | [Abrir archivo](../../Fase_3/Evidencias_Individuales/MPAZ_RFID_Diario_Reflexion_3_1_Samantha_Tapia_PARA_REVISION.docx) | Original sin cambios | Para revisión académica |
+| Presentación Fase 2 | [Abrir archivo](../Evidencias_Proyecto/Presentacion_Proyecto/Presentaci%C3%B3n%20Proyecto.pptx) | Original sin cambios | Para revisión académica |
+| Diario 3.1 de Samantha | [Abrir archivo](../../Fase_3/Evidencias_Individuales/Material_de_Apoyo/MPAZ_RFID_Diario_Reflexion_3_1_Samantha_Tapia_PARA_REVISION.docx) | Original sin cambios | Para revisión académica |
 | Presentación Final Capstone | [Versiones anteriores](../../Fase_3/Evidencias_Grupales/Historial_Borradores) | [Presentación oficial de defensa — cuatro diapositivas, dos minutos](../../Fase_3/Evidencias_Grupales/MPAZ_RFID_Capstone_4_Diapositivas_2_Minutos.pptx) | Vigente |
 
 [Revisión completa y pendientes vigentes](../../REVISION_ACADEMICA_2026-11-09.md). El formulario 2.6 y las versiones previas se conservan como antecedentes. La entrega vigente se identifica al inicio.

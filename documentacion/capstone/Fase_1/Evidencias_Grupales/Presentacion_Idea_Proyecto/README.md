@@ -2,7 +2,7 @@
 
 **Estado: PPTX subido y verificado en GitHub (no significa aprobación docente).**
 
-- [Abrir presentación PowerPoint](./Presentacion_Idea_Proyecto_MPAZ_RFID_REVISION.pptx)
+- [Abrir presentación PowerPoint](../Presentaci%C3%B3n%20Proyecto.pptx)
 - [Ver revisión y ajustes pendientes](REVISION_PRESENTACION_FASE1.md)
 
 La presentación contiene 18 diapositivas y corresponde a la evidencia grupal de la idea del proyecto MPAZ RFID.

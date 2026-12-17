@@ -5,7 +5,7 @@
 ## Documentos principales de Fase 2
 
 1. [Informe Final Capstone — redacción aprobada por el equipo](Evidencias_Grupales/MPAZ_RFID_Informe_Final_Capstone_003D.docx) · [Versiones anteriores](Evidencias_Grupales/Historial_Borradores/README.md). [Índice de evidencias de Semana 16](Evidencias_Proyecto/Evidencias_Semana16/README.md).
-2. [Guía de desarrollo 2.4 con anexos verificables](Evidencias_Grupales/2.4_GuiaEstudiante_Fase_2_DesarrolloProyecto_APT_MPAZ_RFID_ANEXOS_VERIFICABLES_REVISION.docx) · **Para revisión académica**.
+2. [Guía de desarrollo 2.4 con anexos verificables](Evidencias_Grupales/2.4_GuiaEstudiante_Fase%202_DesarrolloProyecto%20APT%20%28Espa%C3%B1ol%29.docx) · **Para revisión académica**.
 
 [Historial de borradores](Evidencias_Grupales/Historial_Borradores/README.md) · [Material de apoyo](Evidencias_Grupales/Material_de_Apoyo/README.md) · [Mapa de rutas y verificación](../MANIFIESTO_REORGANIZACION_FASE_2.md).
 
@@ -19,12 +19,12 @@ Organización basada en el directorio del equipo y en las carpetas del ZIP de ca
 
 | Documento | Ubicación | Estado |
 |---|---|---|
-| [2.1 — diario de reflexión](Evidencias_Individuales/2.1_APT122_DiarioReflexionFase2_MPAZ_RFID_BORRADOR_GRUPAL.docx) | Evidencias individuales, según el directorio | **Borrador grupal disponible; pendiente de revisión por Samantha y Lucas** y de confirmar destino con el docente. |
+| [2.1 — diario de reflexión](Evidencias_Individuales/Material_de_Apoyo/2.1_APT122_DiarioReflexionFase2_MPAZ_RFID_BORRADOR_GRUPAL.docx) | Material de apoyo | Borrador conjunto. No se localizaron diarios individuales de Samantha ni de Lucas. |
 | [2.2 — hoja de apoyo](Evidencias_Individuales/Material_de_Apoyo/2.2_APT122_AutoevaluacionAvance_Fase2_Tapia_Samantha_HOJA_DE_APOYO.docx) | Material de apoyo individual | Disponible; pendiente de revisión. |
 | [2.2 — propuesta de Samantha](Evidencias_Individuales/Material_de_Apoyo/2.2_APT122_Propuesta_Autoevaluacion_Fase2_Samantha_Tapia_PARA_REVISION.docx) | Material de apoyo individual | Disponible; pendiente de revisión y confirmación personal. |
 | [2.4 — guía de desarrollo](Evidencias_Grupales/Historial_Borradores/2.4_GuiaEstudiante_Fase_2_DesarrolloProyecto_APT_MPAZ_RFID_BORRADOR.docx) | Evidencias grupales | **Borrador anterior conservado**; nueva versión con anexos disponible más abajo, pendiente de revisión docente. |
 
-Los materiales 2.2 no son la autoevaluación oficial final marcada. Los formularios oficiales de Samantha y Lucas siguen pendientes. La plantilla 2.1 solicita respuesta grupal aunque el directorio la ubique en individuales.
+Los materiales 2.2 no son la autoevaluación oficial final marcada. Los formularios oficiales de Samantha y Lucas siguen pendientes. La indicación final para GitHub exige un diario 2.1 por estudiante.
 
 ## Evidencias del proyecto
 
@@ -48,7 +48,7 @@ Las plantillas oficiales recibidas no se dan por entregas completadas. Se mantie
 
 ## Versión 2.4 con anexos verificables
 
-[Nuevo Word 2.4 para revisión](Evidencias_Grupales/2.4_GuiaEstudiante_Fase_2_DesarrolloProyecto_APT_MPAZ_RFID_ANEXOS_VERIFICABLES_REVISION.docx) disponible con anexos A1–A3 de diseño y B1–B3 de ejecución. **Pendiente de revisión docente y validación de responsables.** El [Word anterior](Evidencias_Grupales/Historial_Borradores/2.4_GuiaEstudiante_Fase_2_DesarrolloProyecto_APT_MPAZ_RFID_BORRADOR.docx) se conserva como borrador histórico.
+[Nuevo Word 2.4 para revisión](Evidencias_Grupales/2.4_GuiaEstudiante_Fase%202_DesarrolloProyecto%20APT%20%28Espa%C3%B1ol%29.docx) disponible con anexos A1–A3 de diseño y B1–B3 de ejecución. **Pendiente de revisión docente y validación de responsables.** El [Word anterior](Evidencias_Grupales/Historial_Borradores/2.4_GuiaEstudiante_Fase_2_DesarrolloProyecto_APT_MPAZ_RFID_BORRADOR.docx) se conserva como borrador histórico.
 
 [Inventario de las seis imágenes y alcance](Evidencias_Proyecto/README_EVIDENCIAS_2.4.md): tablas y consulta SQLite de demostración, comunicación ESP32–API con HTTP 200, evento repetido rechazado en copia de pruebas (7 registros antes y después) y fotografías ESP32/PN532. HTTP 200 no acredita una asistencia nueva; la consulta SQL no está correlacionada con esa solicitud.
 
@@ -81,7 +81,7 @@ El TXT original de terminal y su informe técnico se conservan en sus rutas exis
 
 ## Índice actualizado — 04-11-2026
 
-[Fichas de Iteración](Evidencias_Proyecto/Fichas_de_Iteracion/README.md): copias 02–05 conservando originales y borrador 05; Word 06 y anexo Excel disponibles. Ficha 01 pendiente de ubicar. Anexos técnicos 05 conservados en sus rutas, sin duplicación.
+[Fichas de Iteración](Evidencias_Proyecto/Fichas_de_Iteracion/README.md): copias 02–05 conservando originales y borrador 05; Word 06 y anexo Excel disponibles. La Ficha 01 es una reconstrucción retrospectiva en Material de Apoyo. No se localizó el original firmado. Anexos técnicos 05 conservados en sus rutas, sin duplicación.
 
 
 ## Carga documental del 09-11-2026
@@ -91,8 +91,8 @@ El TXT original de terminal y su informe técnico se conservan en sus rutas exis
 | Vista Lógica | [Abrir archivo](Evidencias_Proyecto/Evidencias_Documentacion/Vistas_4mas1/MPAZ_RFID_Formulario_Vista_Logica_003D_PARA_REVISION.docx) | [Revisión 09-11-2026](Evidencias_Proyecto/Evidencias_Documentacion/Vistas_4mas1/MPAZ_RFID_Formulario_Vista_Logica_003D_REVISION_2026-11-09.docx) | Para revisión académica |
 | Vista de Desarrollo | [Abrir archivo](Evidencias_Proyecto/Evidencias_Documentacion/Vistas_4mas1/MPAZ_RFID_Formulario_Vista_Desarrollo_003D_PARA_REVISION.docx) | [Revisión 09-11-2026](Evidencias_Proyecto/Evidencias_Documentacion/Vistas_4mas1/MPAZ_RFID_Formulario_Vista_Desarrollo_003D_REVISION_2026-11-09.docx) | Para revisión académica |
 | Informe Final Capstone | [Versiones anteriores](Evidencias_Grupales/Historial_Borradores/README.md) | [Informe Final Capstone — redacción aprobada por el equipo](Evidencias_Grupales/MPAZ_RFID_Informe_Final_Capstone_003D.docx) | Vigente |
-| Presentación Fase 2 | [Abrir archivo](Evidencias_Proyecto/Presentacion_Proyecto/MPAZ_Fase2_Presentacion.pptx) | Original sin cambios | Para revisión académica |
-| Diario 3.1 de Samantha | [Abrir archivo](../Fase_3/Evidencias_Individuales/MPAZ_RFID_Diario_Reflexion_3_1_Samantha_Tapia_PARA_REVISION.docx) | Original sin cambios | Para revisión académica |
+| Presentación Fase 2 | [Abrir archivo](Evidencias_Proyecto/Presentacion_Proyecto/Presentaci%C3%B3n%20Proyecto.pptx) | Original sin cambios | Para revisión académica |
+| Diario 3.1 de Samantha | [Abrir archivo](../Fase_3/Evidencias_Individuales/Material_de_Apoyo/MPAZ_RFID_Diario_Reflexion_3_1_Samantha_Tapia_PARA_REVISION.docx) | Original sin cambios | Para revisión académica |
 | Presentación Final Capstone | [Versiones anteriores](../Fase_3/Evidencias_Grupales/Historial_Borradores) | [Presentación oficial de defensa — cuatro diapositivas, dos minutos](../Fase_3/Evidencias_Grupales/MPAZ_RFID_Capstone_4_Diapositivas_2_Minutos.pptx) | Vigente |
 
 [Revisión académica, correcciones y pendientes](../REVISION_ACADEMICA_2026-11-09.md) — Disponible para revisión; no implica aprobación docente.

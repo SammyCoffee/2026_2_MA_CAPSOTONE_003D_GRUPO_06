@@ -34,7 +34,7 @@ El TXT original de terminal y su informe técnico se conservan en sus rutas exis
 
 ## Índice actualizado — 04-11-2026
 
-[Fichas de Iteración](Fichas_de_Iteracion/README.md): copias 02–05 conservando originales y borrador 05; Word 06 y anexo Excel disponibles. Ficha 01 pendiente de ubicar. Anexos técnicos 05 conservados en sus rutas, sin duplicación.
+[Fichas de Iteración](Fichas_de_Iteracion/README.md): copias 02–05 conservando originales y borrador 05; Word 06 y anexo Excel disponibles. La Ficha 01 es una reconstrucción retrospectiva en Material de Apoyo. No se localizó el original firmado. Anexos técnicos 05 conservados en sus rutas, sin duplicación.
 
 
 ## Carga documental del 09-11-2026
@@ -44,8 +44,8 @@ El TXT original de terminal y su informe técnico se conservan en sus rutas exis
 | Vista Lógica | [Abrir archivo](Evidencias_Documentacion/Vistas_4mas1/MPAZ_RFID_Formulario_Vista_Logica_003D_PARA_REVISION.docx) | [Revisión 09-11-2026](Evidencias_Documentacion/Vistas_4mas1/MPAZ_RFID_Formulario_Vista_Logica_003D_REVISION_2026-11-09.docx) | Para revisión académica |
 | Vista de Desarrollo | [Abrir archivo](Evidencias_Documentacion/Vistas_4mas1/MPAZ_RFID_Formulario_Vista_Desarrollo_003D_PARA_REVISION.docx) | [Revisión 09-11-2026](Evidencias_Documentacion/Vistas_4mas1/MPAZ_RFID_Formulario_Vista_Desarrollo_003D_REVISION_2026-11-09.docx) | Para revisión académica |
 | Informe Final Capstone | [Versiones anteriores](../Evidencias_Grupales/Historial_Borradores/README.md) | [Informe Final Capstone — redacción aprobada por el equipo](../Evidencias_Grupales/MPAZ_RFID_Informe_Final_Capstone_003D.docx) | Vigente |
-| Presentación Fase 2 | [Abrir archivo](Presentacion_Proyecto/MPAZ_Fase2_Presentacion.pptx) | Original sin cambios | Para revisión académica |
-| Diario 3.1 de Samantha | [Abrir archivo](../../Fase_3/Evidencias_Individuales/MPAZ_RFID_Diario_Reflexion_3_1_Samantha_Tapia_PARA_REVISION.docx) | Original sin cambios | Para revisión académica |
+| Presentación Fase 2 | [Abrir archivo](Presentacion_Proyecto/Presentaci%C3%B3n%20Proyecto.pptx) | Original sin cambios | Para revisión académica |
+| Diario 3.1 de Samantha | [Abrir archivo](../../Fase_3/Evidencias_Individuales/Material_de_Apoyo/MPAZ_RFID_Diario_Reflexion_3_1_Samantha_Tapia_PARA_REVISION.docx) | Original sin cambios | Para revisión académica |
 | Presentación Final Capstone | [Versiones anteriores](../../Fase_3/Evidencias_Grupales/Historial_Borradores) | [Presentación oficial de defensa — cuatro diapositivas, dos minutos](../../Fase_3/Evidencias_Grupales/MPAZ_RFID_Capstone_4_Diapositivas_2_Minutos.pptx) | Vigente |
 
 [Revisión académica, correcciones y pendientes](../../REVISION_ACADEMICA_2026-11-09.md) — Disponible para revisión; no implica aprobación docente.

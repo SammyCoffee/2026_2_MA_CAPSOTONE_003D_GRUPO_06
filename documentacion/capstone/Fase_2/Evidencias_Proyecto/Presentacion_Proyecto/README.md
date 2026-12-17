@@ -2,7 +2,7 @@
 
 Disponibles para revisión académica; no se certifica aprobación docente.
 
-- [Presentación Fase 2 — original conservado](MPAZ_Fase2_Presentacion.pptx)
+- [Presentación Fase 2 — original conservado](Presentaci%C3%B3n%20Proyecto.pptx)
 
 [Revisión, verificación y pendientes](../../../REVISION_ACADEMICA_2026-11-09.md)
 

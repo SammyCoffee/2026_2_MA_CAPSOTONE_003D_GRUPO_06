@@ -4,10 +4,11 @@ Sistema MPAZ RFID · Duoc UC, sede Maipú · APT122 · Sección 003D · Grupo 6.
 
 - [Informe final oficial aprobado por el equipo](Fase_2/Evidencias_Grupales/MPAZ_RFID_Informe_Final_Capstone_003D.docx)
 - [Historial de informes y formulario 2.6](Fase_2/Evidencias_Grupales/Historial_Borradores/README.md)
-- [Presentación vigente de defensa](Fase_3/Evidencias_Grupales/MPAZ_RFID_Capstone_4_Diapositivas_2_Minutos.pptx)
+- [Presentación vigente de defensa](Fase_3/Evidencias_Grupales/Presentaci%C3%B3n%20Final%20del%20proyecto%20%28Espa%C3%B1ol%29.pptx)
+- [Diario 1.2 de Lucas · respuestas parciales](Fase_1/Evidencias_Individuales/Baeza_Lucas_1.2_APT122_DiarioReflexionFase1.docx)
 - [Fase 1](Fase_1/README.md) · [Fase 2](Fase_2/README.md) · [Fase 3](Fase_3/README.md)
 
-El inventario previo, tomado desde `ef99f86`, registró **204 archivos**. El inventario de la preparación de la defensa registró **219 archivos**. La rama contiene **231 archivos** del árbol Capstone, incluidos entregables, datos de prueba, índices y controles, sin contar este índice. Se mantuvieron las ubicaciones y la separación de entregables individuales. Enlaces relativos dentro de esta rama y referencias por SHA para fuentes técnicas externas al árbol documental.
+El inventario previo, tomado desde `ef99f86`, registró **204 archivos**. El inventario de la preparación de la defensa registró **219 archivos**. Las cifras corresponden al inventario histórico. Enlaces relativos dentro de esta rama y referencias por SHA para fuentes técnicas externas al árbol documental.
 
 **Estados.** Comprobado indica un resultado acotado al ambiente de prueba o una entrega documental verificada. Histórico conserva la fecha o el contexto de origen. Parcial indica cobertura incompleta. Pendiente indica falta de evidencia suficiente. Un guion indica que el metadato no quedó acreditado. El resultado local no acredita operación escolar.
 
@@ -27,7 +28,7 @@ El inventario previo, tomado desde `ef99f86`, registró **204 archivos**. El inv
 | Administración y exportación | Paso 65 en el informe; [Semana 16, E06/E09/E10](Fase_2/Evidencias_Proyecto/Evidencias_Semana16/README.md); [68BE](Fase_2/Evidencias_Proyecto/Evidencias_Sistema_Aplicacion/Resultados_automatizados_68BE.txt). El CSV de E09 contiene una fila ficticia; el de E10 solo cabecera tras reiniciar. |
 | Calendario | [CAL-01 a CAL-05 en E14](Fase_2/Evidencias_Proyecto/Evidencias_Semana16/README.md). Las cinco caracterizaciones mantienen su alcance histórico. El cierre tardío tiene un escenario posterior ensayado en 68BE. Las reglas escolares y la conciliación semanal siguen pendientes. |
 | Ficha 01 | [Reconstrucción documental retrospectiva](Fase_2/Evidencias_Proyecto/Fichas_de_Iteracion/Material_de_Apoyo/Ficha_Avance_01_MPAZ_RFID_Reconstruccion_Documental.docx). Material de consulta. La ficha original continúa sin localizarse y su fecha y aprobación docente no constan. |
-| Entregables individuales | [Fase 1](Fase_1/Evidencias_Individuales/README.md) · [Fase 2](Fase_2/Evidencias_Individuales/README.md) · [Fase 3](Fase_3/Evidencias_Individuales/README.md). Los cuatro Word académicos de Fase 3 están preparados y pendientes de validación personal por sus autores. |
+| Entregables individuales | [Fase 1](Fase_1/Evidencias_Individuales/README.md) · [Fase 2](Fase_2/Evidencias_Individuales/README.md) · [Fase 3](Fase_3/Evidencias_Individuales/README.md). Diarios 3.1 con conformidad del equipo (17-12-2026). Las autoevaluaciones 3.2 documentan preparación y requieren valoración personal del desempeño. |
 
 ## Referencias técnicas por versión
 
@@ -75,7 +76,7 @@ La columna «Ruta» corresponde al directorio desde `documentacion/capstone/`. E
 
 | Código | Archivo y enlace | Ruta | Descripción | Fase | Fecha | Versión o referencia | Tipo | Estado | Apartado |
 |---|---|---|---|---|---|---|---|---|---|
-| APT-1.5 | [1.5_GuiaEstudiante_Fase_1_Definicion_Proyecto_APT_PARA_REVISION.docx](Fase_1/Evidencias_Grupales/1.5_GuiaEstudiante_Fase_1_Definicion_Proyecto_APT_PARA_REVISION.docx) | `Fase_1/Evidencias_Grupales` | Alcance inicial y requerimientos del proyecto | 1 | — | Guía para revisión | Word | Histórico | 2–4, 7 |
+| APT-1.5 | [1.5_GuiaEstudiante_Fase 1_Definicion Proyecto APT (Español).docx](Fase_1/Evidencias_Grupales/1.5_GuiaEstudiante_Fase%201_Definicion%20Proyecto%20APT%20%28Espa%C3%B1ol%29.docx) | `Fase_1/Evidencias_Grupales` | Alcance inicial y requerimientos del proyecto | 1 | — | Guía para revisión | Word | Histórico | 2–4, 7 |
 | A-002 | [PLAN_DE_COMPLETADO_GUIA_1.5.md](Fase_1/Evidencias_Grupales/Material_de_Apoyo/PLAN_DE_COMPLETADO_GUIA_1.5.md) | `Fase_1/Evidencias_Grupales/Material_de_Apoyo` | Material de análisis y planificación | 1 | — | — | Guía, índice o control | Histórico | 2–4, 7, 13, 16 |
 | PLAN-GANTT | [MPAZ_RFID_Cronograma_18_Semanas.xlsx](Fase_2/Evidencias_Proyecto/Cronograma/MPAZ_RFID_Cronograma_18_Semanas.xlsx) | `Fase_2/Evidencias_Proyecto/Cronograma` | Cronograma de 18 semanas | 2 | — | Plan académico | Planilla | Histórico | 7, 13 |
 | A-004 | [README.md](Fase_2/Evidencias_Proyecto/Cronograma/README.md) | `Fase_2/Evidencias_Proyecto/Cronograma` | Referencia documental de cronograma | 2 | — | — | Guía, índice o control | Histórico | 2–4, 7, 13, 16 |
@@ -238,13 +239,13 @@ La columna «Ruta» corresponde al directorio desde `documentacion/capstone/`. E
 | Código | Archivo y enlace | Ruta | Descripción | Fase | Fecha | Versión o referencia | Tipo | Estado | Apartado |
 |---|---|---|---|---|---|---|---|---|---|
 | G-001 | [CONTROL_ENTREGA.md](CONTROL_ENTREGA.md) | `.` | Referencia documental de capstone | Transversal | — | — | Guía, índice o control | Histórico | 12–16, 18, 20 |
-| G-002 | [1.4_APT122_FormativaFase1_MPAZ_RFID_Preparada.docx](Fase_1/Evidencias_Grupales/1.4_APT122_FormativaFase1_MPAZ_RFID_Preparada.docx) | `Fase_1/Evidencias_Grupales` | Material de entregables académicos | 1 | — | — | Word | Histórico | 12–16, 18, 20 |
+| G-002 | [1.4_APT122_FormativaFase1_MPAZ_RFID_Preparada.docx](Fase_1/Evidencias_Grupales/Material_de_Apoyo/1.4_APT122_FormativaFase1_MPAZ_RFID_Preparada.docx) | `Fase_1/Evidencias_Grupales/Material_de_Apoyo` | Material de entregables académicos | 1 | — | — | Word | Histórico | 12–16, 18, 20 |
 | G-003 | [README.md](Fase_1/Evidencias_Grupales/Material_de_Apoyo/README.md) | `Fase_1/Evidencias_Grupales/Material_de_Apoyo` | Referencia documental de material de apoyo | 1 | — | — | Guía, índice o control | Histórico | 12–16, 18, 20 |
-| G-004 | [Presentacion_Idea_Proyecto_MPAZ_RFID_REVISION.pptx](Fase_1/Evidencias_Grupales/Presentacion_Idea_Proyecto/Presentacion_Idea_Proyecto_MPAZ_RFID_REVISION.pptx) | `Fase_1/Evidencias_Grupales/Presentacion_Idea_Proyecto` | Material de entregables académicos | 1 | — | — | Presentación | Histórico | 12–16, 18, 20 |
+| G-004 | [Presentación Proyecto.pptx](Fase_1/Evidencias_Grupales/Presentaci%C3%B3n%20Proyecto.pptx) | `Fase_1/Evidencias_Grupales` | Material de entregables académicos | 1 | — | — | Presentación | Histórico | 12–16, 18, 20 |
 | G-005 | [README.md](Fase_1/Evidencias_Grupales/Presentacion_Idea_Proyecto/README.md) | `Fase_1/Evidencias_Grupales/Presentacion_Idea_Proyecto` | Referencia documental de presentacion idea proyecto | 1 | — | — | Guía, índice o control | Histórico | 12–16, 18, 20 |
 | G-006 | [REVISION_PRESENTACION_FASE1.md](Fase_1/Evidencias_Grupales/Presentacion_Idea_Proyecto/REVISION_PRESENTACION_FASE1.md) | `Fase_1/Evidencias_Grupales/Presentacion_Idea_Proyecto` | Referencia documental de presentacion idea proyecto | 1 | — | — | Guía, índice o control | Histórico | 12–16, 18, 20 |
 | G-007 | [README.md](Fase_1/Evidencias_Grupales/README.md) | `Fase_1/Evidencias_Grupales` | Referencia documental de evidencias grupales | 1 | — | — | Guía, índice o control | Histórico | 12–16, 18, 20 |
-| G-008 | [1.3_APT122_AutoevaluacionFase1_MPAZ_RFID_Completada.docx](Fase_1/Evidencias_Individuales/1.3_APT122_AutoevaluacionFase1_MPAZ_RFID_Completada.docx) | `Fase_1/Evidencias_Individuales` | Entregable o apoyo de evaluación y reflexión | 1 | — | — | Word | Histórico | 12–16, 18, 20 |
+| G-008 | [1.3_APT122_AutoevaluacionFase1_MPAZ_RFID_Completada.docx](Fase_1/Evidencias_Individuales/Material_de_Apoyo/1.3_APT122_AutoevaluacionFase1_MPAZ_RFID_Completada.docx) | `Fase_1/Evidencias_Individuales/Material_de_Apoyo` | Entregable o apoyo de evaluación y reflexión | 1 | — | — | Word | Histórico | 12–16, 18, 20 |
 | G-009 | [BORRADOR_1.1_AutoevaluacionCompetenciasFase1.md](Fase_1/Evidencias_Individuales/Material_de_Apoyo/BORRADOR_1.1_AutoevaluacionCompetenciasFase1.md) | `Fase_1/Evidencias_Individuales/Material_de_Apoyo` | Entregable o apoyo de evaluación y reflexión | 1 | — | — | Guía, índice o control | Histórico | 12–16, 18, 20 |
 | G-010 | [README.md](Fase_1/Evidencias_Individuales/Material_de_Apoyo/README.md) | `Fase_1/Evidencias_Individuales/Material_de_Apoyo` | Referencia documental de material de apoyo | 1 | — | — | Guía, índice o control | Histórico | 12–16, 18, 20 |
 | G-011 | [README.md](Fase_1/Evidencias_Individuales/README.md) | `Fase_1/Evidencias_Individuales` | Referencia documental de evidencias individuales | 1 | — | — | Guía, índice o control | Histórico | 12–16, 18, 20 |
@@ -254,7 +255,7 @@ La columna «Ruta» corresponde al directorio desde `documentacion/capstone/`. E
 | G-015 | [REVISION_Y_PLAN_ENTREGA.md](Fase_1/REVISION_Y_PLAN_ENTREGA.md) | `Fase_1` | Referencia documental de fase 1 | 1 | — | — | Guía, índice o control | Histórico | 12–16, 18, 20 |
 | G-016 | [CONTROL_CORRECCIONES_2026-10-15.md](Fase_2/CONTROL_CORRECCIONES_2026-10-15.md) | `Fase_2` | Referencia documental de fase 2 | 2 | 2026-10-15 (archivo) | — | Guía, índice o control | Histórico | 12–16, 18, 20 |
 | G-017 | [CONTROL_ENTREGAS_FASE_2.md](Fase_2/CONTROL_ENTREGAS_FASE_2.md) | `Fase_2` | Referencia documental de fase 2 | 2 | — | — | Guía, índice o control | Histórico | 12–16, 18, 20 |
-| G-018 | [2.4_GuiaEstudiante_Fase_2_DesarrolloProyecto_APT_MPAZ_RFID_ANEXOS_VERIFICABLES_REVISION.docx](Fase_2/Evidencias_Grupales/2.4_GuiaEstudiante_Fase_2_DesarrolloProyecto_APT_MPAZ_RFID_ANEXOS_VERIFICABLES_REVISION.docx) | `Fase_2/Evidencias_Grupales` | Material de entregables académicos | 2 | — | — | Word | Histórico | 12–16, 18, 20 |
+| G-018 | [2.4_GuiaEstudiante_Fase 2_DesarrolloProyecto APT (Español).docx](Fase_2/Evidencias_Grupales/2.4_GuiaEstudiante_Fase%202_DesarrolloProyecto%20APT%20%28Espa%C3%B1ol%29.docx) | `Fase_2/Evidencias_Grupales` | Material de entregables académicos | 2 | — | — | Word | Histórico | 12–16, 18, 20 |
 | G-019 | [2.4_GuiaEstudiante_Fase_2_DesarrolloProyecto_APT_MPAZ_RFID_BORRADOR.docx](Fase_2/Evidencias_Grupales/Historial_Borradores/2.4_GuiaEstudiante_Fase_2_DesarrolloProyecto_APT_MPAZ_RFID_BORRADOR.docx) | `Fase_2/Evidencias_Grupales/Historial_Borradores` | Versión anterior conservada para trazabilidad | 2 | — | — | Word | Histórico | 12–16, 18, 20 |
 | G-020 | [2.6_Informe_Final_Fase2_MPAZ_RFID_003D_BORRADOR_PARA_REVISION.docx](Fase_2/Evidencias_Grupales/Historial_Borradores/2.6_Informe_Final_Fase2_MPAZ_RFID_003D_BORRADOR_PARA_REVISION.docx) | `Fase_2/Evidencias_Grupales/Historial_Borradores` | Versión anterior conservada para trazabilidad | 2 | — | — | Word | Histórico | 12–16, 18, 20 |
 | G-021 | [2.6_Informe_Final_Fase2_MPAZ_RFID_003D_BORRADOR_REVISION_2026-11-09.docx](Fase_2/Evidencias_Grupales/Historial_Borradores/2.6_Informe_Final_Fase2_MPAZ_RFID_003D_BORRADOR_REVISION_2026-11-09.docx) | `Fase_2/Evidencias_Grupales/Historial_Borradores` | Versión anterior conservada para trazabilidad | 2 | 2026-11-09 (archivo) | — | Word | Histórico | 12–16, 18, 20 |
@@ -272,7 +273,7 @@ La columna «Ruta» corresponde al directorio desde `documentacion/capstone/`. E
 | G-033 | [MPAZ_RFID_Informe_Extenso_20_Apartados_003D_PRACTICA_REVISION_2026-11-17.docx](Fase_2/Evidencias_Grupales/Material_de_Apoyo/MPAZ_RFID_Informe_Extenso_20_Apartados_003D_PRACTICA_REVISION_2026-11-17.docx) | `Fase_2/Evidencias_Grupales/Material_de_Apoyo` | Material de entregables académicos | 2 | 2026-11-17 (archivo) | — | Word | Histórico | 12–16, 18, 20 |
 | G-034 | [README.md](Fase_2/Evidencias_Grupales/Material_de_Apoyo/README.md) | `Fase_2/Evidencias_Grupales/Material_de_Apoyo` | Referencia documental de material de apoyo | 2 | — | — | Guía, índice o control | Histórico | 12–16, 18, 20 |
 | G-035 | [README.md](Fase_2/Evidencias_Grupales/README.md) | `Fase_2/Evidencias_Grupales` | Referencia documental de evidencias grupales | 2 | — | — | Guía, índice o control | Histórico | 12–16, 18, 20 |
-| G-036 | [2.1_APT122_DiarioReflexionFase2_MPAZ_RFID_BORRADOR_GRUPAL.docx](Fase_2/Evidencias_Individuales/2.1_APT122_DiarioReflexionFase2_MPAZ_RFID_BORRADOR_GRUPAL.docx) | `Fase_2/Evidencias_Individuales` | Entregable o apoyo de evaluación y reflexión | 2 | — | — | Word | Histórico | 12–16, 18, 20 |
+| G-036 | [2.1_APT122_DiarioReflexionFase2_MPAZ_RFID_BORRADOR_GRUPAL.docx](Fase_2/Evidencias_Individuales/Material_de_Apoyo/2.1_APT122_DiarioReflexionFase2_MPAZ_RFID_BORRADOR_GRUPAL.docx) | `Fase_2/Evidencias_Individuales/Material_de_Apoyo` | Entregable o apoyo de evaluación y reflexión | 2 | — | — | Word | Histórico | 12–16, 18, 20 |
 | G-037 | [2.2_APT122_AutoevaluacionAvance_Fase2_Tapia_Samantha_HOJA_DE_APOYO.docx](Fase_2/Evidencias_Individuales/Material_de_Apoyo/2.2_APT122_AutoevaluacionAvance_Fase2_Tapia_Samantha_HOJA_DE_APOYO.docx) | `Fase_2/Evidencias_Individuales/Material_de_Apoyo` | Entregable o apoyo de evaluación y reflexión | 2 | — | — | Word | Histórico | 12–16, 18, 20 |
 | G-038 | [2.2_APT122_Propuesta_Autoevaluacion_Fase2_Samantha_Tapia_PARA_REVISION.docx](Fase_2/Evidencias_Individuales/Material_de_Apoyo/2.2_APT122_Propuesta_Autoevaluacion_Fase2_Samantha_Tapia_PARA_REVISION.docx) | `Fase_2/Evidencias_Individuales/Material_de_Apoyo` | Entregable o apoyo de evaluación y reflexión | 2 | — | — | Word | Histórico | 12–16, 18, 20 |
 | G-039 | [GUIA_DE_AUTOEVALUACION_2.2.md](Fase_2/Evidencias_Individuales/Material_de_Apoyo/GUIA_DE_AUTOEVALUACION_2.2.md) | `Fase_2/Evidencias_Individuales/Material_de_Apoyo` | Material de entregables académicos | 2 | — | — | Guía, índice o control | Histórico | 12–16, 18, 20 |
@@ -290,7 +291,7 @@ La columna «Ruta» corresponde al directorio desde `documentacion/capstone/`. E
 | G-051 | [guia-4.png](Fase_2/Evidencias_Proyecto/Evidencias_Documentacion/guia-4.png) | `Fase_2/Evidencias_Proyecto/Evidencias_Documentacion` | Material de entregables académicos | 2 | — | — | Imagen | Histórico | 12–16, 18, 20 |
 | G-052 | [Bitacora_Semana_15_MPAZ_RFID_003D_2026-11-17.docx](Fase_2/Evidencias_Proyecto/Evidencias_Sistema_Aplicacion/Bitacora_Semana_15_MPAZ_RFID_003D_2026-11-17.docx) | `Fase_2/Evidencias_Proyecto/Evidencias_Sistema_Aplicacion` | Material de entregables académicos | 2 | 2026-11-17 (archivo) | — | Word | Histórico | 12–16, 18, 20 |
 | G-053 | [Bitacora_Semana_15_MPAZ_RFID_003D_PRACTICA_REVISION_2026-11-17.docx](Fase_2/Evidencias_Proyecto/Evidencias_Sistema_Aplicacion/Bitacora_Semana_15_MPAZ_RFID_003D_PRACTICA_REVISION_2026-11-17.docx) | `Fase_2/Evidencias_Proyecto/Evidencias_Sistema_Aplicacion` | Material de entregables académicos | 2 | 2026-11-17 (archivo) | — | Word | Histórico | 12–16, 18, 20 |
-| G-054 | [MPAZ_Fase2_Presentacion.pptx](Fase_2/Evidencias_Proyecto/Presentacion_Proyecto/MPAZ_Fase2_Presentacion.pptx) | `Fase_2/Evidencias_Proyecto/Presentacion_Proyecto` | Material de entregables académicos | 2 | — | — | Presentación | Histórico | 12–16, 18, 20 |
+| G-054 | [Presentación Proyecto.pptx](Fase_2/Evidencias_Proyecto/Presentacion_Proyecto/Presentaci%C3%B3n%20Proyecto.pptx) | `Fase_2/Evidencias_Proyecto/Presentacion_Proyecto` | Material de entregables académicos | 2 | — | — | Presentación | Histórico | 12–16, 18, 20 |
 | G-055 | [README.md](Fase_2/Evidencias_Proyecto/Presentacion_Proyecto/README.md) | `Fase_2/Evidencias_Proyecto/Presentacion_Proyecto` | Referencia documental de presentacion proyecto | 2 | — | — | Guía, índice o control | Histórico | 12–16, 18, 20 |
 | G-056 | [README.md](Fase_2/Evidencias_Proyecto/README.md) | `Fase_2/Evidencias_Proyecto` | Referencia documental de evidencias proyecto | 2 | — | — | Guía, índice o control | Histórico | 12–16, 18, 20 |
 | G-057 | [README_EVIDENCIAS_2.4.md](Fase_2/Evidencias_Proyecto/README_EVIDENCIAS_2.4.md) | `Fase_2/Evidencias_Proyecto` | Referencia documental de evidencias proyecto | 2 | — | — | Guía, índice o control | Histórico | 12–16, 18, 20 |
@@ -302,7 +303,7 @@ La columna «Ruta» corresponde al directorio desde `documentacion/capstone/`. E
 | APT-PPT | [MPAZ_RFID_Capstone_4_Diapositivas_2_Minutos.pptx](Fase_3/Evidencias_Grupales/MPAZ_RFID_Capstone_4_Diapositivas_2_Minutos.pptx) | `Fase_3/Evidencias_Grupales` | Presentación oficial de defensa, cuatro diapositivas | 3 | — | Versión de dos minutos | Presentación | Comprobado | 12, 17, 18 |
 | APT-PPT-ANT | [MPAZ_RFID_Grupo6_Presentacion_FINAL_ENFOQUE_DOCENTE_2026-11-25.pptx](Fase_3/Evidencias_Grupales/Historial_Borradores/MPAZ_RFID_Grupo6_Presentacion_FINAL_ENFOQUE_DOCENTE_2026-11-25.pptx) | `Fase_3/Evidencias_Grupales/Historial_Borradores` | Presentación anterior de defensa, conservada íntegra | 3 | 25-11-2026 | — | Presentación | Histórico | 12, 17, 18 |
 | G-064 | [README.md](Fase_3/Evidencias_Grupales/README.md) | `Fase_3/Evidencias_Grupales` | Referencia documental de evidencias grupales | 3 | — | — | Guía, índice o control | Histórico | 12–16, 18, 20 |
-| G-065 | [MPAZ_RFID_Diario_Reflexion_3_1_Samantha_Tapia_PARA_REVISION.docx](Fase_3/Evidencias_Individuales/MPAZ_RFID_Diario_Reflexion_3_1_Samantha_Tapia_PARA_REVISION.docx) | `Fase_3/Evidencias_Individuales` | Diario de trabajo anterior a la pauta 3.1 | 3 | — | — | Word | Histórico | 12–16, 18, 20 |
+| G-065 | [MPAZ_RFID_Diario_Reflexion_3_1_Samantha_Tapia_PARA_REVISION.docx](Fase_3/Evidencias_Individuales/Material_de_Apoyo/MPAZ_RFID_Diario_Reflexion_3_1_Samantha_Tapia_PARA_REVISION.docx) | `Fase_3/Evidencias_Individuales/Material_de_Apoyo` | Diario de trabajo anterior a la pauta 3.1 | 3 | — | — | Word | Histórico | 12–16, 18, 20 |
 | G-066 | [README.md](Fase_3/Evidencias_Individuales/README.md) | `Fase_3/Evidencias_Individuales` | Referencia documental de evidencias individuales | 3 | — | — | Guía, índice o control | Histórico | 12–16, 18, 20 |
 | G-067 | [README.md](Fase_3/README.md) | `Fase_3` | Referencia documental de fase 3 | 3 | — | — | Guía, índice o control | Histórico | 12–16, 18, 20 |
 | G-068 | [INFORME_CONFORMIDAD_DUOC_2026-11-04.md](INFORME_CONFORMIDAD_DUOC_2026-11-04.md) | `.` | Material de entregables académicos | Transversal | 2026-11-04 (archivo) | — | Guía, índice o control | Histórico | 12–16, 18, 20 |
@@ -327,11 +328,13 @@ La columna «Ruta» corresponde al directorio desde `documentacion/capstone/`. E
 
 ## Word académicos de Fase 3
 
+El equipo comunicó el 17 de diciembre de 2026 su conformidad con las reflexiones de Samantha Tapia y Lucas Baeza y con los requisitos de entrega. Este registro no acredita firmas individuales ni aprobación docente.
+
 | Documento | Estado |
 |---|---|
-| [Tapia_Samantha_3.1_APT122_DiarioReflexionFase3.docx](Fase_3/Evidencias_Individuales/Tapia_Samantha_3.1_APT122_DiarioReflexionFase3.docx) | Pendiente de validación personal |
+| [Tapia_Samantha_3.1_APT122_DiarioReflexionFase3.docx](Fase_3/Evidencias_Individuales/Tapia_Samantha_3.1_APT122_DiarioReflexionFase3.docx) | Conformidad del equipo comunicada el 17-12-2026. |
 | [Tapia_Samantha_3.2_APT122_AutoevaluacionFase3.docx](Fase_3/Evidencias_Individuales/Tapia_Samantha_3.2_APT122_AutoevaluacionFase3.docx) | Pendiente de validación personal |
-| [Baeza_Lucas_3.1_APT122_DiarioReflexionFase3.docx](Fase_3/Evidencias_Individuales/Baeza_Lucas_3.1_APT122_DiarioReflexionFase3.docx) | Pendiente de validación personal |
+| [Baeza_Lucas_3.1_APT122_DiarioReflexionFase3.docx](Fase_3/Evidencias_Individuales/Baeza_Lucas_3.1_APT122_DiarioReflexionFase3.docx) | Conformidad del equipo comunicada el 17-12-2026. |
 | [Baeza_Lucas_3.2_APT122_AutoevaluacionFase3.docx](Fase_3/Evidencias_Individuales/Baeza_Lucas_3.2_APT122_AutoevaluacionFase3.docx) | Pendiente de validación personal |
 
 ## Material de consulta y preparación de Fase 3 · 01-12-2026
@@ -345,4 +348,4 @@ La columna «Ruta» corresponde al directorio desde `documentacion/capstone/`. E
 | [Diario 3.1 de Lucas · propuesta en Word](Fase_3/Evidencias_Individuales/Material_de_Apoyo/Lucas_Baeza_3_1_Diario_Reflexion_Fase3_BORRADOR_PARA_VALIDAR.docx) | Material de trabajo anterior |
 | [Guía 3.2 de Lucas · preparación de la autoevaluación sin calificaciones](Fase_3/Evidencias_Individuales/Material_de_Apoyo/Lucas_Baeza_3_2_Guia_Autoevaluacion_Fase3_PARA_VALIDAR.docx) | Material de trabajo anterior |
 
-[Manifiesto SHA-256](Fase_3/SHA256_FASE3_2026-12-01.txt). [Diferencia de formato y duración pendiente de confirmación docente](Fase_3/README.md#presentación-del-2-de-diciembre).
+[Manifiesto SHA-256](Fase_3/SHA256_FASE3_2026-12-01.txt). [Duración y requisitos orales de la presentación](Fase_3/README.md#presentación-del-2-de-diciembre).
