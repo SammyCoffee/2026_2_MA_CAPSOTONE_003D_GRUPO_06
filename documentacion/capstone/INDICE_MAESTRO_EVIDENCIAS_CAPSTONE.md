@@ -346,4 +346,4 @@ El equipo comunicó el 17 de diciembre de 2026 su conformidad con las reflexione
 | [Diario 3.1 de Lucas · propuesta en Word](Fase_3/Evidencias_Individuales/Material_de_Apoyo/Lucas_Baeza_3_1_Diario_Reflexion_Fase3_BORRADOR_PARA_VALIDAR.docx) | Material de trabajo anterior |
 | [Guía 3.2 de Lucas · preparación de la autoevaluación sin calificaciones](Fase_3/Evidencias_Individuales/Material_de_Apoyo/Lucas_Baeza_3_2_Guia_Autoevaluacion_Fase3_PARA_VALIDAR.docx) | Material de trabajo anterior |
 
-[Manifiesto SHA-256](Fase_3/SHA256_FASE3_2026-12-01.txt). [Duración y requisitos orales de la presentación](Fase_3/README.md#presentación-del-2-de-diciembre).
+[Manifiesto SHA-256](Fase_3/SHA256_FASE3_2026-12-01.txt). [Duración y requisitos orales de la presentación](Fase_3/README.md#presentación).
